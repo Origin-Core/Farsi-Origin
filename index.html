@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Farsi-Origin | فارسی‌سازی بازی‌های ویدیویی</title>
-<meta name="description" content="فارسی‌سازی بازی‌های ویدیویی — فارسی اوریجین –فارسی ساز Farsi_origin" />
-<meta name="theme-color" content="#0A1118" />
+<title>Farsi-Origin | اطلاعیه رسمی انتقال فارسی‌سازها به سایت جدید</title>
+<meta name="description" content="اطلاعیه رسمی Farsi-Origin: از این پس فارسی‌سازهای بازی‌های ویدیویی در سایت جدید منتشر می‌شوند. راهنمای دسترسی و کانال رسمی اطلاع‌رسانی." />
+<meta name="theme-color" content="#080C15" />
 
 <link rel="icon" type="image/png" href="/Farsi-Origin/favicon.png" />
 
@@ -14,446 +14,423 @@
 <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
 <style>
-  :root{
-    /* تم اصلی */
-    --bg-deep:#0A1118;
-    --bg-panel:#111C26;
-    --bg-panel-light:#1A2936;
-    --jade-dark:#0B4F36;
-    --jade-bright:#10B981;
-    --jade-soft:#A7F3D0;
-    --teal:#34D399;
+:root {
+  color-scheme: dark;
+  --bg: #080c15;
+  --bg-soft: #0e1522;
+  --panel: rgba(17, 26, 42, .78);
+  --panel-strong: #121d30;
+  --line: rgba(145, 177, 210, .16);
+  --text: #edf3fa;
+  --muted: #9eafc4;
+  --cyan: #83d9e8;
+  --cyan-strong: #43bfd4;
+  --ice: #c4eaf0;
+  --ember: #c9826f;
+  --radius-xl: 30px;
+  --radius-lg: 22px;
+  --ease: cubic-bezier(.2,.8,.2,1);
+  --font-display: 'Lalezar', sans-serif;
+  --font-body: 'Noto Sans Arabic', sans-serif;
+  --font-brand: 'Space Grotesk', sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: var(--text);
+  background:
+    radial-gradient(900px 600px at 88% -12%, rgba(52, 126, 158, .20), transparent 66%),
+    radial-gradient(700px 560px at 0% 40%, rgba(91, 77, 120, .15), transparent 66%),
+    radial-gradient(760px 480px at 70% 105%, rgba(156, 91, 77, .10), transparent 68%),
+    var(--bg);
+  font-family: var(--font-body);
+  line-height: 1.85;
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .24;
+  background-image:
+    linear-gradient(rgba(168, 205, 222, .045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(168, 205, 222, .045) 1px, transparent 1px);
+  background-size: 58px 58px;
+  mask-image: linear-gradient(to bottom, black, transparent 82%);
+}
+::selection { color: #071018; background: var(--cyan); }
+a { color: inherit; text-decoration: none; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; border-radius: 8px; }
+img { display: block; max-width: 100%; }
+.container { width: min(1160px, calc(100% - 40px)); margin-inline: auto; }
 
-    /* تم ویژه (پولی) */
-    --gold-dark:#78350F;
-    --gold-bright:#F59E0B;
-    --gold-soft:#FDE68A;
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid rgba(145, 177, 210, .13);
+  background: rgba(8, 12, 21, .76);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+.header-inner {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.logo { display: inline-flex; align-items: center; gap: 11px; }
+.logo-mark {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 12px rgba(131, 217, 232, .24));
+  transition: transform .45s var(--ease), filter .45s ease;
+}
+.logo:hover .logo-mark { transform: rotate(-7deg) scale(1.08); filter: drop-shadow(0 0 16px rgba(131, 217, 232, .48)); }
+.logo-text { color: var(--text); font-family: var(--font-brand); font-size: 1.22rem; font-weight: 700; direction: ltr; }
+.logo-accent { color: var(--cyan); }
+.nav { display: flex; align-items: center; gap: clamp(14px, 2.5vw, 30px); color: var(--muted); font-size: .91rem; }
+.nav a { position: relative; transition: color .25s ease; }
+.nav a::after {
+  content: "";
+  position: absolute;
+  right: 0; bottom: -7px;
+  width: 0; height: 1px;
+  background: linear-gradient(90deg, var(--cyan), var(--ember));
+  transition: width .3s var(--ease);
+}
+.nav a:hover { color: var(--text); }
+.nav a:hover::after { width: 100%; }
 
-    --text-primary:#F1F5F9;
-    --text-muted:#94A3B8;
-    --border-subtle:rgba(52,211,153,0.08);
-    --border-gold:rgba(245,158,11,0.2);
+section { padding-block: clamp(66px, 8vw, 108px); }
+.hero { position: relative; padding-top: clamp(42px, 7vw, 86px); }
+.notice-shell {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(280px, .92fr);
+  align-items: center;
+  gap: clamp(26px, 5vw, 68px);
+  padding: clamp(26px, 5vw, 62px);
+  border: 1px solid rgba(149, 194, 215, .22);
+  border-radius: var(--radius-xl);
+  background:
+    linear-gradient(135deg, rgba(22, 38, 58, .92), rgba(11, 18, 31, .88) 58%, rgba(33, 28, 42, .82));
+  box-shadow: 0 34px 100px rgba(0, 0, 0, .34), inset 0 1px rgba(255,255,255,.045);
+}
+.notice-shell::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 520px; height: 520px;
+  left: -230px; top: -285px;
+  border: 1px solid rgba(131, 217, 232, .13);
+  border-radius: 50%;
+  box-shadow: 0 0 0 35px rgba(131, 217, 232, .025), 0 0 0 85px rgba(131, 217, 232, .018);
+}
+.notice-shell::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 300px; height: 300px;
+  right: 28%; bottom: -245px;
+  border-radius: 50%;
+  background: rgba(177, 103, 91, .12);
+  filter: blur(55px);
+}
+.notice-copy { position: relative; z-index: 1; }
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
+  padding: 7px 13px;
+  border: 1px solid rgba(131, 217, 232, .22);
+  border-radius: 999px;
+  color: var(--ice);
+  background: rgba(131, 217, 232, .075);
+  font-family: var(--font-brand);
+  font-size: .78rem;
+  letter-spacing: .04em;
+}
+.eyebrow::before {
+  content: "";
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--ember);
+  box-shadow: 0 0 14px rgba(201, 130, 111, .85);
+}
+.hero-title {
+  max-width: 760px;
+  margin: 0 0 14px;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 6vw, 4.7rem);
+  font-weight: 400;
+  line-height: 1.26;
+  letter-spacing: .01em;
+  background: linear-gradient(120deg, #fff 10%, #b8e4ed 58%, #d29a89 105%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rise-in .8s var(--ease) both;
+}
+.hero-sub {
+  max-width: 650px;
+  margin: 0 0 25px;
+  color: #bdcadd;
+  font-size: clamp(1.03rem, 1.7vw, 1.19rem);
+  line-height: 2.1;
+  animation: rise-in .8s var(--ease) .1s both;
+}
+.hero-sub strong { color: var(--ice); font-weight: 700; }
+.notice-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; animation: rise-in .8s var(--ease) .2s both; }
+.btn-primary, .btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 12px 22px;
+  border-radius: 15px;
+  font-weight: 700;
+  transition: transform .3s var(--ease), box-shadow .3s ease, border-color .3s ease, background .3s ease;
+}
+.btn-primary {
+  color: #07121b;
+  background: linear-gradient(115deg, #a5e5ec, #58bdcf 65%, #76aebd);
+  box-shadow: 0 12px 32px rgba(67, 191, 212, .19);
+}
+.btn-primary:hover { transform: translateY(-4px); box-shadow: 0 18px 38px rgba(67, 191, 212, .3); }
+.btn-secondary { border: 1px solid var(--line); color: var(--ice); background: rgba(255,255,255,.025); }
+.btn-secondary:hover { transform: translateY(-3px); border-color: rgba(131,217,232,.4); background: rgba(131,217,232,.07); }
+.notice-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 24px; color: var(--muted); font-size: .92rem; }
+.notice-meta a { color: var(--cyan); font-weight: 700; border-bottom: 1px dashed rgba(131,217,232,.5); }
+.notice-meta a:hover { color: white; }
+.notice-media {
+  position: relative;
+  min-height: 290px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(149,194,215,.15);
+  border-radius: 25px;
+  background:
+    radial-gradient(circle at 50% 46%, rgba(90, 160, 181, .19), transparent 59%),
+    linear-gradient(145deg, rgba(255,255,255,.045), rgba(255,255,255,.008));
+}
+.notice-media::before, .notice-media::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(131,217,232,.18);
+  border-radius: 50%;
+  aspect-ratio: 1;
+}
+.notice-media::before { width: 76%; animation: orbit 32s linear infinite; }
+.notice-media::after { width: 57%; border-style: dashed; opacity: .65; animation: orbit 42s linear infinite reverse; }
+.hero-banner {
+  position: relative;
+  z-index: 1;
+  width: 87%;
+  max-height: 320px;
+  object-fit: contain;
+  filter: drop-shadow(0 22px 40px rgba(0,0,0,.4));
+  animation: float 7s ease-in-out infinite;
+}
+.media-caption {
+  position: absolute;
+  bottom: 17px; right: 18px;
+  z-index: 2;
+  color: #93a8bd;
+  font: 600 .68rem var(--font-brand);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
 
-    --font-display:'Lalezar', sans-serif;
-    --font-body:'Noto Sans Arabic', sans-serif;
-    --font-brand:'Space Grotesk', sans-serif;
+.section-head { margin: 0 auto 34px; text-align: center; }
+.section-head .eyebrow { margin-bottom: 12px; }
+.section-title {
+  margin: 0;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1.4;
+}
+.section-description { max-width: 620px; margin: 10px auto 0; color: var(--muted); }
+.how { position: relative; }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none; }
+.step-card {
+  position: relative;
+  min-height: 230px;
+  overflow: hidden;
+  padding: 25px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(145deg, rgba(22,34,53,.86), rgba(12,19,32,.82));
+  box-shadow: 0 18px 48px rgba(0,0,0,.13);
+  transition: transform .35s var(--ease), border-color .35s ease, box-shadow .35s ease;
+}
+.step-card::after {
+  content: "";
+  position: absolute;
+  left: -45px; bottom: -85px;
+  width: 170px; height: 170px;
+  border-radius: 50%;
+  background: rgba(83, 171, 190, .07);
+  filter: blur(10px);
+}
+.step-card:hover { transform: translateY(-7px); border-color: rgba(131,217,232,.34); box-shadow: 0 25px 55px rgba(0,0,0,.22); }
+.step-num {
+  display: grid;
+  place-items: center;
+  width: 45px; height: 45px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(131,217,232,.24);
+  border-radius: 14px;
+  color: var(--cyan);
+  background: rgba(131,217,232,.075);
+  font: 700 1rem var(--font-brand);
+  box-shadow: inset 0 0 18px rgba(131,217,232,.06);
+}
+.step-card h3 { margin: 0 0 8px; color: var(--text); font-size: 1.11rem; }
+.step-card p { margin: 0; color: var(--muted); font-size: .93rem; line-height: 1.9; }
+.step-card a { color: var(--cyan); font-weight: 700; border-bottom: 1px dashed rgba(131,217,232,.4); }
 
-    --radius-lg:20px;
-    --radius-md:14px;
+.request-section { padding-top: 18px; }
+.request-box {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(28px, 5vw, 54px);
+  border: 1px solid rgba(201,130,111,.23);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  background:
+    radial-gradient(500px 240px at 50% 0%, rgba(201,130,111,.12), transparent 75%),
+    linear-gradient(145deg, rgba(28,32,48,.92), rgba(13,20,33,.93));
+  box-shadow: 0 25px 75px rgba(0,0,0,.24);
+}
+.request-box::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 12px;
+  border: 1px solid rgba(255,255,255,.045);
+  border-radius: 20px;
+  pointer-events: none;
+}
+.request-title { margin: 0 0 8px; color: var(--text); font: 400 clamp(1.8rem, 3vw, 2.45rem)/1.4 var(--font-display); }
+.request-desc { max-width: 680px; margin: 0 auto 24px; color: var(--muted); }
+.legacy-panel {
+  position: relative;
+  width: min(100%, 720px);
+  min-height: 150px;
+  margin: 26px auto 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid rgba(201,130,111,.17);
+  border-radius: 19px;
+  background: rgba(4,8,15,.34);
+}
+.legacy-content {
+  padding: 25px;
+  color: #8390a0;
+  filter: blur(2.3px);
+  opacity: .48;
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  text-decoration-color: rgba(201,130,111,.9);
+  user-select: none;
+}
+.legacy-content p { margin: 3px 0; }
+.legacy-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px;
+  background: rgba(8,12,21,.35);
+  backdrop-filter: blur(2px);
+}
+.legacy-overlay strong { color: var(--ice); font-size: clamp(1.05rem, 2.2vw, 1.25rem); }
+.legacy-overlay .btn-primary { min-height: 44px; padding: 9px 18px; font-size: .9rem; }
 
-    /* انیمیشن فنری‌تر و گرافیکی‌تر */
-    --ease-spring: cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
-  }
+.site-footer {
+  margin-top: 40px;
+  padding-block: 34px;
+  border-top: 1px solid var(--line);
+  background: rgba(5,9,16,.68);
+}
+.footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 22px; }
+.footer-brand p { margin: 6px 0 0; color: var(--muted); font-size: .88rem; }
+.footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: #b6c6d8;
+  background: rgba(255,255,255,.025);
+  font-size: .88rem;
+  transition: transform .25s var(--ease), color .25s ease, border-color .25s ease, background .25s ease;
+}
+.footer-link:hover { transform: translateY(-3px); color: var(--ice); border-color: rgba(131,217,232,.35); background: rgba(131,217,232,.06); }
+.footer-link svg { width: 17px; height: 17px; flex: none; }
+.footer-link.youtube:hover { border-color: rgba(201,130,111,.48); color: #f0b5a4; }
+.footer-link.telegram:hover { border-color: rgba(131,217,232,.45); color: var(--cyan); }
 
-  *,*::before,*::after{ box-sizing:border-box; }
-  html{ scroll-behavior:smooth; }
-  body{
-    margin:0;
-    background:var(--bg-deep);
-    color:var(--text-primary);
-    font-family:var(--font-body);
-    line-height:1.7;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-  img{ max-width:100%; display:block; }
-  a, button{ color:inherit; text-decoration:none; font-family:inherit; border:none; cursor:pointer; }
-  ::selection{ background:var(--jade-bright); color:var(--bg-deep); }
-  :focus-visible{ outline:2px solid var(--jade-bright); outline-offset:3px; border-radius:4px; }
+@keyframes rise-in { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@keyframes orbit { to { transform: rotate(360deg); } }
 
-  .container{ max-width:1180px; margin-inline:auto; padding-inline:clamp(1rem,4vw,2rem); }
+@media (max-width: 850px) {
+  .notice-shell { grid-template-columns: 1fr; }
+  .notice-media { min-height: 250px; grid-row: 1; }
+  .hero-banner { max-height: 260px; }
+  .steps { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .container { width: min(100% - 28px, 1160px); }
+  .header-inner { min-height: 68px; gap: 10px; }
+  .logo-mark { width: 34px; height: 34px; }
+  .logo-text { font-size: 1.02rem; }
+  .nav { gap: 12px; font-size: .78rem; }
+  .nav a:last-child { display: none; }
+  .notice-shell { padding: 22px; border-radius: 23px; gap: 23px; }
+  .notice-media { min-height: 210px; }
+  .hero-banner { max-height: 220px; }
+  .hero-title { font-size: clamp(2.4rem, 12vw, 3.4rem); }
+  .hero-sub { font-size: .98rem; }
+  .notice-actions { align-items: stretch; flex-direction: column; }
+  .notice-actions a { width: 100%; }
+  .notice-meta { align-items: flex-start; }
+  section { padding-block: 58px; }
+  .steps { grid-template-columns: 1fr; }
+  .step-card { min-height: 0; }
+  .request-box { padding: 27px 18px; border-radius: 23px; }
+  .legacy-panel { min-height: 170px; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
 
-  .bg-ambient{
-    position:fixed; inset:0; z-index:-1; pointer-events:none;
-    background:
-      radial-gradient(600px 420px at 85% -5%, rgba(16,185,129,0.12), transparent 60%),
-      radial-gradient(560px 420px at 10% 15%, rgba(52,211,153,0.06), transparent 60%),
-      radial-gradient(400px 400px at 50% 120%, rgba(245,158,11,0.03), transparent 60%),
-      var(--bg-deep);
-  }
-
-  /* ---------- Header ---------- */
-  .site-header{
-    position:sticky; top:0; z-index:40;
-    background:rgba(10,17,24,0.75);
-    backdrop-filter:blur(12px);
-    -webkit-backdrop-filter:blur(12px);
-    border-bottom:1px solid var(--border-subtle);
-    transition: transform 0.3s var(--ease-smooth);
-  }
-  .header-inner{ display:flex; align-items:center; justify-content:space-between; padding-block:0.9rem; }
-  .logo{ display:flex; align-items:center; gap:0.65rem; }
-
-  .logo-mark{ width:36px; height:36px; flex:none; transition: transform 0.4s var(--ease-spring), filter 0.4s ease; }
-  .logo:hover .logo-mark { transform: scale(1.12) rotate(-5deg); filter: drop-shadow(0 0 8px rgba(16,185,129,0.4)); }
-
-  .logo-text{ font-family:var(--font-brand); font-weight:700; font-size:1.25rem; letter-spacing:0.01em; }
-  .logo-accent{ color:var(--jade-bright); }
-  .nav{ display:flex; align-items:center; gap:clamp(1rem,3vw,2rem); font-size:0.95rem; color:var(--text-muted); font-weight:500; }
-  .nav a{ transition:color .2s ease, transform .2s ease; display:inline-block; }
-  .nav a:hover{ color:var(--text-primary); transform:translateY(-1px); }
-
-  /* ---------- Sections generic ---------- */
-  section{ padding-block:clamp(3rem,8vw,5.5rem); }
-  .eyebrow{
-    font-family:var(--font-brand); font-weight:600; font-size:0.85rem;
-    letter-spacing:0.12em; color:var(--jade-bright); text-transform:uppercase;
-    margin:0 0 0.75rem;
-    display:inline-block;
-    padding:0.2rem 0.8rem;
-    background:rgba(16,185,129,0.1);
-    border-radius:100px;
-  }
-  h2{ font-family:var(--font-display); font-weight:400; font-size:clamp(1.8rem,3.2vw,2.5rem); margin:0 0 2.5rem; letter-spacing:0.5px; }
-
-  /* ---------- Hero ---------- */
-  .hero{ padding-block:clamp(4rem,12vw,7rem) clamp(3rem,8vw,5rem); position:relative; overflow:hidden; }
-  .hero-inner{ max-width:1100px; text-align:center; }
-  .hero-banner{
-    width:min(100%,1100px);
-    height:auto;
-    display:block;
-    margin:0 auto 2.5rem;
-    object-fit:contain;
-    filter:drop-shadow(0 18px 35px rgba(0,0,0,0.35));
-    transition:transform .45s var(--ease-spring), filter .45s ease;
-  }
-  .hero-banner:hover{
-    transform:translateY(-4px) scale(1.015);
-    filter:drop-shadow(0 22px 45px rgba(16,185,129,0.18));
-  }
-  .hero-content{
-    max-width:760px;
-    margin-inline:auto;
-  }
-  .hero-title{
-    font-family:var(--font-display); font-weight:400;
-    font-size:clamp(2.4rem,6vw,4.2rem); line-height:1.25; margin:0 0 1.1rem;
-    opacity:0; transform:translateY(20px);
-    animation:riseIn .8s var(--ease-spring) .05s forwards;
-    background: linear-gradient(135deg, #FFF 30%, var(--jade-soft));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-  }
-  .hero-sub{
-    font-size:clamp(1rem,1.6vw,1.15rem); color:var(--text-muted); max-width:52ch; margin:0 0 2rem;
-    opacity:0; transform:translateY(20px);
-    animation:riseIn .8s var(--ease-smooth) .15s forwards;
-  }
-  .hero .btn-primary{
-    opacity:0; transform:translateY(20px);
-    animation:riseIn .8s var(--ease-spring) .25s forwards;
-  }
-  .btn-primary{
-    display:inline-flex; align-items:center; gap:0.5rem;
-    background:var(--jade-bright); color:var(--bg-deep); font-weight:700; font-size:1rem;
-    padding:0.9rem 1.8rem; border-radius:100px;
-    box-shadow:0 8px 24px -8px rgba(16,185,129,0.6);
-    transition:transform .3s var(--ease-spring), box-shadow .3s ease, background .3s ease;
-  }
-  .btn-primary:hover{ transform:translateY(-3px) scale(1.02); background: #14b8a6; box-shadow:0 14px 30px -8px rgba(20,184,166,0.7); }
-  .btn-primary:active{ transform:translateY(1px) scale(0.98); }
-
-  /* ---------- How it works ---------- */
-  .how{ border-top:1px solid var(--border-subtle); border-bottom:1px solid var(--border-subtle); background:rgba(16,185,129,0.015); position:relative; }
-  .how::before { content:''; position:absolute; top:0; left:50%; transform:translateX(-50%); width:60%; height:1px; background:linear-gradient(90deg,transparent,rgba(16,185,129,0.3),transparent); }
-  .steps{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:2rem; }
-  .steps li{ position:relative; padding-inline-start:0; padding:1.5rem; background:rgba(26,41,54,0.3); border-radius:var(--radius-lg); border:1px solid rgba(255,255,255,0.03); transition:transform 0.3s ease; }
-  .steps li:hover{ transform:translateY(-4px); background:rgba(26,41,54,0.6); }
-  .step-num{
-    display:flex; align-items:center; justify-content:center;
-    width:2.8rem; height:2.8rem; border-radius:12px;
-    background:var(--bg-panel); border:1px solid var(--border-subtle);
-    font-family:var(--font-brand); font-weight:700; color:var(--jade-bright); font-size:1.2rem;
-    margin-bottom:1rem;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.2), inset 0 0 10px rgba(16,185,129,0.05);
-  }
-  .steps h3{ font-family:var(--font-body); font-weight:700; font-size:1.1rem; margin:0 0 0.5rem; color:var(--text-primary); }
-  .steps p{ color:var(--text-muted); font-size:0.94rem; margin:0; line-height:1.6; }
-
-  /* ---------- Request Section (بخش جدید درخواست) ---------- */
-  .request-section {
-    border-bottom: 1px solid var(--border-subtle);
-    padding-block: 3.5rem;
-    background: linear-gradient(180deg, rgba(17,28,38,0.5) 0%, rgba(10,17,24,0.5) 100%);
-  }
-  .request-box {
-    background: var(--bg-panel);
-    border: 1px dashed rgba(16,185,129,0.3);
-    border-radius: var(--radius-lg);
-    padding: clamp(1.5rem, 4vw, 2.5rem);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 1.2rem;
-    position: relative;
-    overflow: hidden;
-  }
-  .request-box::before {
-    content: '';
-    position: absolute;
-    top: -50%;
-    left: -50%;
-    width: 200%;
-    height: 200%;
-    background: radial-gradient(circle, rgba(16,185,129,0.05) 0%, transparent 70%);
-    pointer-events: none;
-  }
-  .request-title {
-    font-family: var(--font-display);
-    font-size: clamp(1.4rem, 2.5vw, 1.8rem);
-    margin: 0;
-    color: var(--text-primary);
-  }
-  .request-desc {
-    color: var(--text-muted);
-    font-size: 0.98rem;
-    max-width: 650px;
-    margin: 0;
-    line-height: 1.8;
-  }
-  .request-link {
-    color: var(--teal);
-    font-weight: 600;
-    text-decoration: underline;
-    text-underline-offset: 4px;
-    transition: color 0.2s ease;
-  }
-  .request-link:hover {
-    color: var(--jade-bright);
-  }
-  .btn-request {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.6rem;
-    background: #2AABEE;
-    color: #FFFFFF;
-    font-weight: 700;
-    font-size: 1rem;
-    padding: 0.8rem 1.8rem;
-    border-radius: 100px;
-    box-shadow: 0 8px 20px -6px rgba(42,171,238,0.4);
-    transition: all 0.3s var(--ease-spring);
-  }
-  .btn-request:hover {
-    transform: translateY(-3px) scale(1.02);
-    box-shadow: 0 12px 25px -6px rgba(42,171,238,0.6);
-    background: #229ED9;
-  }
-
-  /* ---------- Games grid ---------- */
-  .games-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:1.8rem; }
-
-  .game-card{
-    background:var(--bg-panel); border:1px solid var(--border-subtle); border-radius:var(--radius-lg);
-    overflow:hidden; display:flex; flex-direction:column; position:relative;
-    opacity:0; transform:translateY(25px);
-    transition:opacity .6s var(--ease-smooth), transform .5s var(--ease-spring), border-color .3s ease, box-shadow .3s ease;
-    transition-delay:var(--delay,0ms);
-  }
-  .game-card.in-view{ opacity:1; transform:translateY(0); }
-  .game-card:not(.skeleton):hover{
-    border-color:rgba(16,185,129,0.4);
-    box-shadow:0 18px 45px -15px rgba(16,185,129,0.25);
-    transform:translateY(-6px);
-  }
-
-  /* حالت هاور برای محصولات پولی */
-  .game-card.is-premium:not(.skeleton):hover{
-    border-color:rgba(245,158,11,0.5);
-    box-shadow:0 18px 45px -15px rgba(245,158,11,0.25);
-  }
-
-  .card-media{ position:relative; aspect-ratio:16/10; overflow:hidden; background:var(--bg-panel-light); border-bottom:1px solid rgba(255,255,255,0.05); }
-  .card-media img{ width:100%; height:100%; object-fit:cover; transition:transform .6s var(--ease-smooth); }
-  .game-card:hover .card-media img{ transform:scale(1.08); }
-
-  .ribbon{
-    position:absolute; top:0.8rem; right:0.8rem;
-    background:rgba(11,79,54,0.9); backdrop-filter:blur(4px); color:var(--jade-soft); 
-    font-weight:700; font-size:0.75rem; padding:0.4rem 0.8rem; border-radius:100px;
-    border: 1px solid rgba(16,185,129,0.3);
-    box-shadow:0 4px 12px rgba(0,0,0,0.3);
-  }
-  .ribbon.premium {
-    background:rgba(120,53,15,0.9); color:var(--gold-soft);
-    border-color:rgba(245,158,11,0.4);
-  }
-
-  .card-body{ padding:1.4rem 1.25rem; display:flex; flex-direction:column; gap:0.6rem; flex:1; background:linear-gradient(to top, var(--bg-panel) 80%, transparent); }
-  .card-title{ font-family:var(--font-display); font-weight:400; font-size:1.4rem; margin:0; line-height:1.3; letter-spacing:0.3px; }
-  .card-desc{
-    color:var(--text-muted); font-size:0.92rem; margin:0 0 0.5rem; flex:1;
-    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
-  }
-
-  .card-meta{ display:flex; align-items:center; justify-content:space-between; margin-bottom:0.5rem; }
-  .file-size { font-size:0.82rem; color:var(--text-muted); background:rgba(255,255,255,0.05); padding:0.2rem 0.6rem; border-radius:6px; }
-
-  .card-actions { display: flex; flex-direction: column; gap: 0.6rem; width: 100%; margin-top: auto; }
-
-  /* دکمه دانلود رایگان */
-  .btn-download{
-    display:flex; align-items:center; justify-content:center; gap:0.5rem; width:100%;
-    background:rgba(16,185,129,0.1); color:var(--jade-bright); font-weight:700; font-size:0.95rem;
-    padding:0.8rem 1rem; border-radius:var(--radius-md); 
-    border:1px solid rgba(16,185,129,0.2);
-    transition:all .2s var(--ease-smooth);
-  }
-  .btn-download:hover{ background:var(--jade-bright); color:var(--bg-deep); border-color:var(--jade-bright); box-shadow:0 6px 16px -4px rgba(16,185,129,0.4); transform:translateY(-2px); }
-  .btn-download:active{ transform:translateY(1px); }
-
-  /* دکمه خرید پولی */
-  .btn-buy{
-    display:flex; align-items:center; justify-content:center; gap:0.5rem; width:100%;
-    background:linear-gradient(135deg, var(--gold-bright), #D97706); color:var(--bg-deep); font-weight:700; font-size:0.95rem;
-    padding:0.8rem 1rem; border-radius:var(--radius-md); 
-    border:none;
-    box-shadow:0 6px 16px -4px rgba(245,158,11,0.5);
-    transition:all .2s var(--ease-smooth);
-  }
-  .btn-buy:hover{ filter:brightness(1.1); transform:translateY(-2px); box-shadow:0 8px 20px -4px rgba(245,158,11,0.6); }
-  .btn-buy:active{ transform:translateY(1px); }
-
-  /* دکمه اطلاعات بیشتر */
-  .btn-secondary {
-    display: flex; align-items: center; justify-content: center; gap: 0.5rem; width: 100%;
-    background: transparent; color: var(--text-primary); font-weight: 600; font-size: 0.95rem;
-    padding: 0.75rem 1rem; border-radius: var(--radius-md); 
-    border: 1px solid rgba(255,255,255,0.15);
-    transition: all .2s var(--ease-smooth);
-  }
-  .btn-secondary:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.3); transform: translateY(-2px); }
-  .btn-secondary:active { transform: translateY(1px); }
-
-  .btn-icon{ width:20px; height:20px; }
-
-  /* ---------- Skeleton ---------- */
-  .game-card.skeleton .card-media{ background:linear-gradient(100deg,var(--bg-panel-light) 30%, rgba(255,255,255,0.04) 50%, var(--bg-panel-light) 70%); background-size:200% 100%; animation:shimmer 1.5s infinite linear; }
-  .skeleton-line{ height:0.9rem; border-radius:6px; margin-bottom:0.7rem; background:linear-gradient(100deg,var(--bg-panel-light) 30%, rgba(255,255,255,0.04) 50%, var(--bg-panel-light) 70%); background-size:200% 100%; animation:shimmer 1.5s infinite linear; }
-  .skeleton .w-70{ width:70%; } .skeleton .w-100{ width:100%; } .skeleton .w-40{ width:40%; }
-
-  /* ---------- Empty / error states ---------- */
-  .state-message{
-    grid-column:1/-1; text-align:center; padding:4rem 1rem;
-    border:2px dashed rgba(255,255,255,0.1); border-radius:var(--radius-lg);
-    background:rgba(255,255,255,0.02);
-  }
-  .state-title{ font-family:var(--font-display); font-size:1.5rem; margin:0 0 0.5rem; }
-  .state-sub{ color:var(--text-muted); margin:0 0 1.5rem; }
-  .btn-retry{
-    background:transparent; border:1px solid var(--jade-bright); color:var(--jade-bright);
-    font-family:var(--font-body); font-weight:600; padding:0.7rem 1.6rem; border-radius:100px;
-    cursor:pointer; transition:all .2s var(--ease-smooth);
-  }
-  .btn-retry:hover{ background:var(--jade-bright); color:var(--bg-deep); transform:scale(1.05); }
-
-  /* ---------- Footer ---------- */
-  .site-footer{ border-top:1px solid var(--border-subtle); padding-block:3rem; background:rgba(10,17,24,0.9); }
-  .footer-inner{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1.5rem; }
-  .footer-inner p{ color:var(--text-muted); font-size:0.9rem; margin:0.4rem 0 0; }
-  .footer-inner > a{ display:inline-flex; align-items:center; gap:0.4rem; color:var(--text-muted); font-size:0.95rem; font-weight:500; transition:all .2s ease; padding:0.5rem 1rem; border-radius:8px; border:1px solid rgba(255,255,255,0.05); }
-  .footer-inner > a:hover{ color:var(--jade-bright); border-color:var(--jade-bright); background:rgba(16,185,129,0.05); }
-
-  /* ---------- Custom Modal (درگاه مالی) ---------- */
-  .modal-overlay {
-    position: fixed; inset: 0; z-index: 100;
-    display: flex; align-items: center; justify-content: center;
-    padding: 1rem;
-    background: rgba(10,17,24, 0.85);
-    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
-    opacity: 0; visibility: hidden; pointer-events: none;
-    transition: opacity 0.3s ease, visibility 0.3s ease;
-  }
-  .modal-overlay.active { opacity: 1; visibility: visible; pointer-events: auto; }
-
-  .modal-box {
-    background: var(--bg-panel);
-    border: 1px solid var(--border-gold);
-    border-radius: var(--radius-lg);
-    width: 100%; max-width: 440px;
-    padding: 2.5rem 2rem;
-    text-align: center;
-    box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5), 0 0 40px -10px rgba(245,158,11,0.15);
-    transform: translateY(30px) scale(0.95);
-    opacity: 0;
-    transition: transform 0.4s var(--ease-spring), opacity 0.3s ease;
-  }
-  .modal-overlay.active .modal-box { transform: translateY(0) scale(1); opacity: 1; }
-
-  .modal-icon { width: 64px; height: 64px; margin: 0 auto 1.5rem; color: var(--gold-bright); filter: drop-shadow(0 4px 8px rgba(245,158,11,0.4)); }
-  .modal-title { font-family: var(--font-display); font-size: 1.8rem; margin: 0 0 0.8rem; color: var(--text-primary); }
-  .modal-desc { color: var(--text-muted); font-size: 1rem; margin: 0 0 2rem; line-height: 1.6; }
-
-  .btn-telegram {
-    display: flex; align-items: center; justify-content: center; gap: 0.6rem;
-    background: #2AABEE; color: #fff; font-weight: 700; font-size: 1.05rem;
-    padding: 1rem; border-radius: var(--radius-md); width: 100%;
-    box-shadow: 0 8px 20px -6px rgba(42,171,238,0.5);
-    transition: all 0.2s var(--ease-spring);
-    margin-bottom: 1rem;
-  }
-  .btn-telegram:hover { transform: translateY(-3px); box-shadow: 0 12px 24px -6px rgba(42,171,238,0.6); }
-  .btn-telegram:active { transform: translateY(0); }
-
-  .btn-modal-close {
-    background: transparent; color: var(--text-muted); font-weight: 600; font-size: 0.95rem;
-    padding: 0.8rem; width: 100%; border-radius: var(--radius-md);
-    transition: all 0.2s ease;
-  }
-  .btn-modal-close:hover { background: rgba(255,255,255,0.05); color: var(--text-primary); }
-
-  /* ---------- Detail View (صفحه اطلاعات بیشتر) ---------- */
-  #detail-view {
-    padding-block: clamp(3rem, 6vw, 4rem);
-    min-height: 80vh;
-  }
-  .btn-back {
-    display: inline-flex; align-items: center; gap: 0.5rem;
-    background: rgba(255,255,255,0.05); color: var(--text-muted);
-    padding: 0.6rem 1.2rem; border-radius: 100px;
-    font-weight: 600; font-size: 0.95rem; border: 1px solid rgba(255,255,255,0.1);
-    transition: all .2s ease; cursor: pointer; margin-bottom: 2rem;
-  }
-  .btn-back:hover { background: rgba(255,255,255,0.1); color: var(--text-primary); transform: translateX(5px); }
-
-  .detail-layout { display: flex; flex-direction: column; gap: 2.5rem; }
-  @media (min-width: 768px) { .detail-layout { flex-direction: row; align-items: flex-start; } }
-
-  .detail-image-wrapper { flex: 0 0 100%; max-width: 420px; position: relative; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-subtle); box-shadow: 0 20px 40px -10px rgba(0,0,0,0.5); }
-  .detail-image-wrapper img { width: 100%; height: auto; display: block; }
-
-  .detail-info { flex: 1; }
-  .detail-info .hero-title { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1rem; }
-  .detail-info .card-meta { justify-content: flex-start; gap: 1rem; font-size: 1rem; }
-
-  .detail-content-area {
-    margin-top: 3rem; background: var(--bg-panel); padding: clamp(1.5rem, 4vw, 3rem);
-    border-radius: var(--radius-lg); border: 1px solid var(--border-subtle);
-    font-size: 1.05rem; line-height: 1.9; color: var(--text-primary);
-  }
-
-  /* استایل برای کدهای HTML درون توضیحات */
-  .detail-content-area h1, .detail-content-area h2, .detail-content-area h3 { color: var(--jade-bright); font-family: var(--font-display); margin-top: 2.5rem; margin-bottom: 1rem; font-weight: normal; }
-  .detail-content-area h1:first-child, .detail-content-area h2:first-child { margin-top: 0; }
-  .detail-content-area p { margin-bottom: 1.5rem; }
-  .detail-content-area img { border-radius: var(--radius-md); max-width: 100%; margin: 1.5rem 0; box-shadow: 0 10px 20px rgba(0,0,0,0.3); }
-  .detail-content-area ul, .detail-content-area ol { margin-bottom: 1.5rem; padding-inline-start: 2rem; color: var(--text-muted); }
-  .detail-content-area li { margin-bottom: 0.5rem; }
-  .detail-content-area a { color: var(--teal); text-decoration: underline; text-underline-offset: 4px; transition: color 0.2s; }
-  .detail-content-area a:hover { color: var(--jade-bright); }
-  .detail-content-area blockquote { border-right: 4px solid var(--jade-bright); margin: 0; padding-right: 1rem; color: var(--text-muted); font-style: italic; background: rgba(16,185,129,0.05); padding: 1rem; border-radius: 8px; }
-
-  @keyframes riseIn{ to{ opacity:1; transform:translateY(0); } }
-  @keyframes shimmer{ to{ background-position:-200% 0; } }
-
-  @media (prefers-reduced-motion: reduce){
-    html{ scroll-behavior:auto; }
-    .hero-title,.hero-sub,.hero .btn-primary,.game-card,.modal-box { animation:none !important; opacity:1 !important; transform:none !important; transition:none !important; }
-    .game-card:not(.skeleton):hover .card-media img{ transform:none; }
-  }
 </style>
 
 <script type="application/ld+json">
@@ -463,489 +440,146 @@
   "name": "Farsi-Origin",
   "alternateName": "Farsi Origin",
   "url": "https://origin-core.github.io/Farsi-Origin/",
-  "description": "مجموعه فارسی‌سازی بازی‌های ویدیویی برای دانلود"
+  "description": "اطلاعیه رسمی Farsi-Origin درباره انتقال انتشار فارسی‌سازهای بازی‌های ویدیویی به سایت جدید."
 }
 </script>
 
+  <link rel="canonical" href="https://origin-core.github.io/Farsi-Origin/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Farsi-Origin | اطلاعیه رسمی" />
+  <meta property="og:description" content="از این پس فارسی‌سازهای Farsi-Origin در سایت جدید منتشر می‌شوند." />
+  <meta property="og:url" content="https://origin-core.github.io/Farsi-Origin/" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/dddmmm.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Farsi-Origin | اطلاعیه رسمی" />
+  <meta name="twitter:description" content="از این پس فارسی‌سازهای Farsi-Origin در سایت جدید منتشر می‌شوند." />
 </head>
 <body>
-
 <div class="bg-ambient" aria-hidden="true"></div>
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="logo" href="#top" aria-label="Farsi-Origin" onclick="closeDetail(event)">
-      <!-- لوگوی PNG -->
-      <img
-        class="logo-mark"
-        src="https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/bbbggg.png"
-        alt="Farsi-Origin"
-        aria-hidden="true"
-      />
+    <a class="logo" href="#notice" aria-label="Farsi-Origin">
+      <img class="logo-mark" src="https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/bbbggg.png" alt="" aria-hidden="true" />
       <span class="logo-text">Farsi<span class="logo-accent">-Origin</span></span>
     </a>
-    <nav class="nav">
-      <a href="#games" onclick="closeDetail(event)">بازی‌ها</a>
-      <a href="#how" onclick="closeDetail(event)">فرایند</a>
-      <a href="https://github.com/Origin-Core/Farsi-Origin" target="_blank" rel="noopener">گیت‌هاب</a>
+    <nav class="nav" aria-label="ناوبری اصلی">
+      <a href="#notice">اطلاعیه</a>
+      <a href="#how">روند کار</a>
+      <a href="#contact">ارتباط</a>
+      <a href="https://youtube.com/@mixo_6" target="_blank" rel="noopener noreferrer">YouTube</a>
     </nav>
   </div>
 </header>
 
-<!-- بخش اصلی سایت (Home) -->
 <main id="home-view">
-  <section class="hero" id="top">
-    <div class="container hero-inner">
+  <section class="hero" id="notice" aria-labelledby="notice-title">
+    <div class="container">
+      <div class="notice-shell">
+        <div class="notice-copy">
+          <p class="eyebrow">اطلاعیه مهم · به‌روزرسانی مسیر انتشار</p>
+          <h1 class="hero-title" id="notice-title">سلام دوستان</h1>
+          <p class="hero-sub">
+            از این به بعد، <strong>فارسی‌سازهای ما در سایت جدید</strong> قرار می‌گیرند.
+            برای مشاهده و دریافت فارسی‌سازها، از طریق لینک زیر وارد سایت جدید شوید.
+          </p>
+          <div class="notice-actions">
+            <a class="btn-primary" href="https://rtx-game.rtx-game.workers.dev/" target="_blank" rel="noopener noreferrer">
+              ورود به سایت جدید
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+            <a class="btn-secondary" href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer">
+              کانال تلگرام ما
+            </a>
+          </div>
+          <div class="notice-meta">
+            <span>کانال تلگرام:</span>
+            <a href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer">@Mix_Develop</a>
+          </div>
+        </div>
 
-      <!-- بنر اصلی سایت -->
-      <img
-        class="hero-banner"
-        src="https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/dddmmm.png"
-        alt="Farsi-Origin"
-      />
-
-      <div class="hero-content">
-        <h1 class="hero-title">   Farsi-Originفارسی‌سازی بازی‌های ویدیویی</h1>
-        <p class="hero-sub"> ما تلاش میکنیم فارسی ساز اکثر بازی هارو براتون قرار بدیم مخصوصا گیم هایی که فارسی سازش در جایی موجود نیست</p>
-        <a class="btn-primary" href="#games">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-          دیدن فارسی‌سازی‌ها
-        </a>
+        <div class="notice-media" aria-label="نشان تصویری Farsi-Origin">
+          <img class="hero-banner" src="https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/dddmmm.png" alt="Farsi-Origin" />
+          <span class="media-caption">FARSI ORIGIN · OFFICIAL NOTICE</span>
+        </div>
       </div>
-
     </div>
   </section>
 
   <section class="how" id="how">
     <div class="container">
-      <p class="eyebrow">روند کار</p>
-      <h2>از ترجمه تا دانلود</h2>
+      <div class="section-head">
+        <p class="eyebrow">راهنمای دسترسی</p>
+        <h2 class="section-title">از این به بعد چطور همراه ما باشید؟</h2>
+        <p class="section-description">مسیر انتشار فارسی‌سازها به سایت جدید منتقل شده؛ راه‌های ارتباطی ما هم در دسترس شماست.</p>
+      </div>
+
       <ol class="steps">
-        <li>
-          <span class="step-num">۱</span>
-          <h3>ترجمه و تست دقیق</h3>
-          <p>متن‌های بازی با دقت ترجمه می‌شن و روی نسخه‌ی اصلی تست می‌شن تا چیزی از قلم نیفته و بازی کرش نکنه.</p>
+        <li class="step-card">
+          <span class="step-num">۰۱</span>
+          <h3>ورود به سایت جدید</h3>
+          <p>برای مشاهده آخرین فارسی‌سازها و دریافت فایل‌ها، از سایت جدید استفاده کنید.</p>
         </li>
-        <li>
-          <span class="step-num">۲</span>
-          <h3>انتشار</h3>
-          <p>فایل فارسی ساز هم در سایت و هم در مخزن منتشر میشه</p>
+        <li class="step-card">
+          <span class="step-num">۰۲</span>
+          <h3>دریافت تازه‌ترین انتشارها</h3>
+          <p>انتشارهای جدید فارسی‌سازها از این پس در همان سایت قرار می‌گیرند.</p>
         </li>
-        <li>
-          <span class="step-num">۳</span>
-          <h3>چنل تلگرام</h3>
-          <p>درصورت داشتن هرگونه مشکل به چنل تلگرام ما مراجعه کنید : @FARSI_ORIGIN</p>
+        <li class="step-card">
+          <span class="step-num">۰۳</span>
+          <h3>دنبال‌کردن اطلاعیه‌ها</h3>
+          <p>برای خبرها و اطلاعیه‌های پروژه، به کانال تلگرام ما سر بزنید: <a href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer">@Mix_Develop</a></p>
         </li>
       </ol>
     </div>
   </section>
 
-  <!-- بخش جدید درخواست فارسی‌ساز -->
-  <section class="request-section">
+  <section class="request-section" id="contact">
     <div class="container">
       <div class="request-box">
-        <h2 class="request-title">فارسی ساز بازیتو پیدا نکردی؟</h2>
-        <p class="request-desc">
-          برای اینکه فارسی ساز بازی مورد نظرتونو اضافه کنیم در ربات تلگرام نام بازی خود را اضافه کنید 
-          <a href="https://t.me/ORIGIN_CORE_IR_bot" target="_blank" rel="noopener" class="request-link">@ORIGIN_CORE_IR_bot</a>
-          <br>
-          برای اطلاع از فارسی ساز های اضافه شده در <a href="https://t.me/farsi_origin" target="_blank" rel="noopener" class="request-link">کانال تلگرام ما</a> عضو بشید.
-        </p>
-        <a href="https://t.me/ORIGIN_CORE_IR_bot" target="_blank" rel="noopener" class="btn-request">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"></path><path d="M22 2l-7 20-4-9-9-4 20-7z"></path></svg>
-          درخواست فارسی ساز
-        </a>
-      </div>
-    </div>
-  </section>
+        <p class="eyebrow">درخواست و پشتیبانی</p>
+        <h2 class="request-title">برای ارتباط با ما</h2>
+        <p class="request-desc">مسیر قبلی درخواست فارسی‌ساز از طریق بات تلگرام دیگر استفاده نمی‌شود. برای ثبت درخواست یا ارتباط، از بات سایت جدید استفاده کنید.</p>
 
-  <section class="games" id="games">
-    <div class="container">
-      <p class="eyebrow">کتابخانه</p>
-      <h2>فارسی‌سازی‌های موجود ⚠️ اگر صفحه زیر خالی است رفرش کنید چندبار</h2>
-      <div id="games-grid" class="games-grid" aria-live="polite"></div>
-    </div>
-  </section>
-</main>
-
-<!-- بخش صفحه اطلاعات بیشتر (جزئیات محصول) -->
-<main id="detail-view" style="display: none;">
-  <div class="container">
-    <button class="btn-back" onclick="closeDetail()">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-      بازگشت به لیست بازی‌ها
-    </button>
-
-    <div class="detail-layout">
-      <div class="detail-image-wrapper">
-        <img id="detail-image" src="" alt="کاور بازی" />
-      </div>
-
-      <div class="detail-info">
-        <h1 id="detail-title" class="hero-title">نام بازی</h1>
-        <div class="card-meta">
-          <span id="detail-size" class="file-size">حجم: -</span>
-          <span id="detail-badge" class="ribbon" style="position:relative; top:0; right:0;">فارسی‌سازی</span>
-        </div>
-
-        <div id="detail-action" style="margin-top: 2rem; max-width: 320px;">
-          <!-- دکمه دانلود/خرید اینجا با جاوا اسکریپت ساخته میشود -->
+        <div class="legacy-panel" aria-label="مسیر قدیمی تلگرام غیرفعال شده است">
+          <div class="legacy-content" aria-hidden="true">
+            <p>بات تلگرام قبلی برای ثبت درخواست فارسی‌ساز</p>
+            <p>ارسال نام بازی و پیگیری درخواست از مسیر قدیمی</p>
+          </div>
+          <div class="legacy-overlay">
+            <strong>به بات سایت جدید پیام بدهید</strong>
+            <a class="btn-primary" href="https://rtx-game.rtx-game.workers.dev/" target="_blank" rel="noopener noreferrer">ورود به بات سایت جدید</a>
+          </div>
         </div>
       </div>
     </div>
-
-    <div id="detail-content" class="detail-content-area">
-      <!-- محتوای کامل HTML یا متنی این‌جا لود می‌شود -->
-    </div>
-  </div>
+  </section>
 </main>
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <div>
+    <div class="footer-brand">
       <span class="logo-text">Farsi<span class="logo-accent">-Origin</span></span>
-      <p><a href="https://t.me/farsi_origin">تلگرام  @FARSI_ORIGIN</a></p>
-      <br>
-        <p><a href="https://mail.google.com/mail/?view=cm&fs=1&to=origin.core.ir@gmail.com">ارسال ایمیل origin.core.ir@gmail.com  </a></p>
+      <p>تجربه بازی با زبان شیرین فارسی</p>
     </div>
-    <a href="https://github.com/Origin-Core/Farsi-Origin" target="_blank" rel="noopener">
-      مخزن گیت‌هاب
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-    </a>
+
+    <div class="footer-links" aria-label="راه‌های ارتباطی">
+      <a class="footer-link telegram" href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></svg>
+        تلگرام
+      </a>
+      <a class="footer-link youtube" href="https://youtube.com/@mixo_6" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg>
+        YouTube
+      </a>
+      <a class="footer-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=origin.core.ir@gmail.com" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        ایمیل
+      </a>
+    </div>
   </div>
 </footer>
 
-<!-- پاپ‌آپ (Modal) درگاه مالی / خرید -->
-<div id="premium-modal" class="modal-overlay" aria-hidden="true">
-  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <svg class="modal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle>
-      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
-      <path d="M11 11h4"></path><path d="M13 9v4"></path>
-    </svg>
-    <h3 id="modal-title" class="modal-title">تهیه نسخه ویژه</h3>
-    <p class="modal-desc">درگاه مالی سایت هنوز راه‌اندازی نشده است. برای خرید این فارسی‌ساز ویژه و حمایت از ما، لطفاً به کانال تلگرام مراجعه کنید.</p>
-
-    <a href="https://t.me/FARSI_ORIGIN" target="_blank" rel="noopener" class="btn-telegram">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"></path><path d="M22 2l-7 20-4-9-9-4 20-7z"></path></svg>
-      مراجعه به @FARSI_ORIGIN
-    </a>
-    <button type="button" class="btn-modal-close" onclick="closePremiumModal()">بازگشت</button>
-  </div>
-</div>
-
-<script>
-(function(){
-  "use strict";
-
-  const GH_OWNER = "Origin-Core";
-  const GH_REPO  = "Farsi-Origin";
-  const API_URL  = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/`;
-
-async function fetchWithRetry(url, retries = 2) {
-  for (let i = 0; i <= retries; i++) {
-    try {
-      const res = await fetch(url, {
-        headers: {
-          "Accept": "application/vnd.github+json"
-        }
-      });
-
-      if (!res.ok) {
-        throw new Error(`HTTP ${res.status}`);
-      }
-
-      return await res.json();
-
-    } catch (error) {
-      if (i === retries) throw error;
-
-      await new Promise(resolve =>
-        setTimeout(resolve, 1000 * (i + 1))
-      );
-    }
-  }
-}
-
-  const IMAGE_EXTS   = ["png","jpg","jpeg","webp","gif"];
-  const ARCHIVE_EXTS = ["zip","rar","7z"];
-  const DESC_EXTS    = ["txt","md","html"];
-
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const grid = document.getElementById("games-grid");
-  const modal = document.getElementById("premium-modal");
-
-  window.allProducts = [];
-
-  window.openPremiumModal = function() {
-    modal.classList.add("active");
-    modal.setAttribute("aria-hidden", "false");
-    document.body.style.overflow = "hidden";
-  };
-
-  window.closePremiumModal = function() {
-    modal.classList.remove("active");
-    modal.setAttribute("aria-hidden", "true");
-    document.body.style.overflow = "";
-  };
-
-  modal.addEventListener("click", function(e) {
-    if (e.target === modal) closePremiumModal();
-  });
-
-  document.addEventListener("keydown", function(e) {
-    if (e.key === "Escape" && modal.classList.contains("active")) closePremiumModal();
-  });
-
-  function escapeHtml(str){
-    return String(str).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  }
-
-  function humanizeName(base){
-    let s = base.replace(/_paid/gi, ""); 
-    s = s.replace(/[-_]+/g, " ").trim();
-    s = s.replace(/\b([a-zA-Z])/g, m => m.toUpperCase());
-    return s;
-  }
-
-  function formatSize(bytes){
-    const units = ["بایت","کیلوبایت","مگابایت","گیگابایت"];
-    let n = bytes, i = 0;
-    while(n >= 1024 && i < units.length - 1){ n /= 1024; i++; }
-    const val = i === 0 ? n : Math.round(n * 10) / 10;
-    return `${val.toLocaleString("fa-IR")} ${units[i]}`;
-  }
-
-  function groupFiles(files){
-    const map = {};
-    for(const f of files){
-      if(f.type !== "file") continue;
-      const dot = f.name.lastIndexOf(".");
-      if(dot <= 0) continue;
-      const base = f.name.slice(0, dot);
-      const ext  = f.name.slice(dot + 1).toLowerCase();
-      const key  = base.toLowerCase().replace(/_paid/g, "");
-
-      if(!map[key]) {
-        map[key] = { 
-          displayName: humanizeName(base), 
-          image: null, 
-          archive: null, 
-          desc: null,
-          isPaid: base.toLowerCase().includes("_paid")
-        };
-      } else {
-        if(base.toLowerCase().includes("_paid")) map[key].isPaid = true;
-      }
-
-      if(IMAGE_EXTS.includes(ext)) map[key].image = f;
-      else if(ARCHIVE_EXTS.includes(ext)) map[key].archive = f;
-      else if(DESC_EXTS.includes(ext)) map[key].desc = f;
-    }
-    return map;
-  }
-
-  function renderSkeleton(){
-    grid.innerHTML = Array.from({length:4}).map(() => `
-      <div class="game-card skeleton" aria-hidden="true">
-        <div class="card-media"></div>
-        <div class="card-body">
-          <div class="skeleton-line w-70"></div>
-          <div class="skeleton-line w-100"></div>
-          <div class="skeleton-line w-40"></div>
-        </div>
-      </div>`).join("");
-  }
-
-  function renderEmpty(){
-    grid.innerHTML = `
-      <div class="state-message">
-        <p class="state-title">هنوز محصولی منتشر نشده</p>
-        <p class="state-sub">به‌زودی اولین فارسی‌ساز در این‌جا قرار می‌گیره. منتظر باشید!</p>
-      </div>`;
-  }
-
-  function renderError(){
-    grid.innerHTML = `
-      <div class="state-message">
-        <p class="state-title">خطا در ارتباط با سرور</p>
-        <p class="state-sub">دریافت لیست بازی‌ها از گیت‌هاب با مشکل مواجه شد. اتصال اینترنت خود را بررسی کنید.</p>
-        <button class="btn-retry" id="retry-btn" type="button">تلاش دوباره</button>
-      </div>`;
-    const btn = document.getElementById("retry-btn");
-    if(btn) btn.addEventListener("click", loadGames);
-  }
-
-  function cardHTML(p, i){
-    const sizeStr = formatSize(p.archive.size);
-
-    const premiumClass = p.isPaid ? "is-premium" : "";
-    const ribbonClass  = p.isPaid ? "ribbon premium" : "ribbon";
-    const ribbonText   = p.isPaid ? "نسخه ویژه (پولی)" : "فارسی‌سازی";
-
-    const buttonHtml = p.isPaid 
-      ? `<button class="btn-buy" type="button" onclick="openPremiumModal()">
-          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-          <span>خرید محصول</span>
-         </button>`
-      : `<a class="btn-download" href="${p.archive.download_url}" download="${escapeHtml(p.archive.name)}">
-          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-          <span>دانلود رایگان</span>
-         </a>`;
-
-    return `
-      <article class="game-card ${premiumClass}" style="--delay:${i * 60}ms">
-        <div class="card-media">
-          <img src="${p.image.download_url}" alt="جلد ${escapeHtml(p.displayName)}" loading="lazy" />
-          <span class="${ribbonClass}">${ribbonText}</span>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">${escapeHtml(p.displayName)}</h3>
-          <p class="card-desc" id="desc-${i}">در حال دریافت توضیحات...</p>
-          <div class="card-meta"><span class="file-size">حجم: ${sizeStr}</span></div>
-          <div class="card-actions">
-            ${buttonHtml}
-            <button class="btn-secondary" type="button" onclick="openDetail(${i})">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-              اطلاعات بیشتر
-            </button>
-          </div>
-        </div>
-      </article>`;
-  }
-
-  function observeCards(){
-    const cards = document.querySelectorAll(".game-card:not(.skeleton)");
-    if(reduceMotion){ cards.forEach(c => c.classList.add("in-view")); return; }
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in-view"); io.unobserve(e.target); } });
-    }, { threshold:0.1 });
-    cards.forEach(c => io.observe(c));
-  }
-
-  async function loadDescriptions(products){
-    await Promise.all(products.map(async (p, i) => {
-      const el = document.getElementById(`desc-${i}`);
-      if(!p.desc) {
-         if(el) el.textContent = "توضیحی برای این بازی ثبت نشده است.";
-         return;
-      }
-      try{
-        const res = await fetch(p.desc.download_url);
-        if(!res.ok) throw new Error();
-        let text = (await res.text()).trim();
-
-        if(p.desc.name.endsWith('.html') || (text.includes('<') && text.includes('>'))) {
-           const temp = document.createElement("div");
-           temp.innerHTML = text;
-           text = temp.textContent || temp.innerText || "";
-        }
-
-        if(!text) {
-          if(el) el.textContent = "توضیحی برای این بازی ثبت نشده است.";
-          return;
-        }
-        if(text.length > 110) text = text.slice(0,110).trim() + "…";
-        if(el) el.textContent = text;
-      }catch(e){
-        if(el) el.textContent = "توضیحی برای این بازی ثبت نشده است.";
-      }
-    }));
-  }
-
-  window.openDetail = function(index) {
-    const p = window.allProducts[index];
-    if(!p) return;
-
-    document.getElementById('detail-image').src = p.image.download_url;
-    document.getElementById('detail-title').textContent = p.displayName;
-    document.getElementById('detail-size').textContent = `حجم: ${formatSize(p.archive.size)}`;
-
-    const badge = document.getElementById('detail-badge');
-    if(p.isPaid) {
-      badge.className = "ribbon premium";
-      badge.textContent = "نسخه ویژه (پولی)";
-    } else {
-      badge.className = "ribbon";
-      badge.textContent = "فارسی‌سازی";
-    }
-
-    const actionContainer = document.getElementById('detail-action');
-    if(p.isPaid) {
-      actionContainer.innerHTML = `<button class="btn-buy" style="padding: 1rem;" type="button" onclick="openPremiumModal()">
-          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-          <span style="font-size: 1.1rem;">خرید و حمایت</span>
-         </button>`;
-    } else {
-      actionContainer.innerHTML = `<a class="btn-download" style="padding: 1rem;" href="${p.archive.download_url}" download="${escapeHtml(p.archive.name)}">
-          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-          <span style="font-size: 1.1rem;">دانلود مستقیم و رایگان</span>
-         </a>`;
-    }
-
-    document.getElementById('home-view').style.display = 'none';
-    document.getElementById('detail-view').style.display = 'block';
-    window.scrollTo({ top: 0, behavior: 'instant' });
-
-    const contentArea = document.getElementById('detail-content');
-    contentArea.innerHTML = '<div style="text-align:center; padding: 2rem;"><div class="skeleton-line w-40" style="margin:auto;"></div></div>';
-
-    if (p.desc) {
-      fetch(p.desc.download_url)
-        .then(r => r.text())
-        .then(text => {
-          if (p.desc.name.endsWith('.html') || (text.includes('<') && text.includes('>'))) {
-            contentArea.innerHTML = text;
-          } else {
-            contentArea.innerHTML = text
-              .replace(/\n/g, "<br>")
-              .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
-              .replace(/__(.*?)__/g, "<strong>$1</strong>");
-          }
-        })
-        .catch(() => contentArea.innerHTML = '<p style="color:var(--text-muted)">خطا در دریافت توضیحات کامل.</p>');
-    } else {
-      contentArea.innerHTML = '<p style="color:var(--text-muted); text-align:center;">توضیحات تکمیلی برای این محصول ثبت نشده است.</p>';
-    }
-  };
-
-  window.closeDetail = function(e) {
-    if(e && e.preventDefault) e.preventDefault();
-    document.getElementById('detail-view').style.display = 'none';
-    document.getElementById('home-view').style.display = 'block';
-    if(!e) {
-      document.getElementById('games').scrollIntoView({ behavior: 'smooth' });
-    } else {
-      window.scrollTo(0,0);
-    }
-  };
-
-  function renderProducts(products){
-    window.allProducts = products;
-    grid.innerHTML = products.map((p, i) => cardHTML(p, i)).join("");
-    observeCards();
-    loadDescriptions(products);
-  }
-
-  async function loadGames(){
-    renderSkeleton();
-    try{
-      const files = await fetchWithRetry(API_URL);
-      if(!Array.isArray(files)) throw new Error("unexpected-response");
-      const groups = groupFiles(files);
-      const products = Object.values(groups).filter(g => g.image && g.archive);
-      if(products.length === 0){ renderEmpty(); return; }
-
-      products.sort((a,b) => a.displayName.localeCompare(b.displayName, "fa"));
-
-      renderProducts(products);
-    }catch(err){
-      renderError();
-    }
-  }
-
-  document.addEventListener("DOMContentLoaded", loadGames);
-})();
-</script>
 </body>
 </html>
