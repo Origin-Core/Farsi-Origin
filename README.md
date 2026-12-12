@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- انیمیشن تایپینگ هدر -->
-<a href="https://origin-core.github.io/Farsi-Origin/">
+<a href="https://rtx-game.rtx-game.workers.dev/">
   <img src="https://readme-typing-svg.herokuapp.com/?font=Lalezar&size=55&color=10B981&center=true&vCenter=true&width=800&height=120&lines=🔥+Farsi+Origin;🎮+فارسی‌سازی+تخصصی+بازی‌ها;🚀+بازی+کن،+به+زبان+خودت!" alt="Farsi Origin Animated Banner" />
 </a>
 
@@ -11,11 +11,11 @@
 <br>
 
 <!-- دکمه‌های انیمیشنی و گرافیکی -->
-<a href="https://origin-core.github.io/Farsi-Origin/">
+<a href="https://rtx-game.rtx-game.workers.dev/">
   <img src="https://img.shields.io/badge/🚀_ورود_به_سایت_اصلی-10B981?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=0A1118" alt="Website"/>
 </a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://t.me/FARSI_ORIGIN">
+<a href="https://t.me/Mix_Develop">
   <img src="https://img.shields.io/badge/💎_عضویت_در_تلگرام-2AABEE?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0A1118" alt="Telegram"/>
 </a>
 
@@ -44,13 +44,12 @@
 ### 🎁 منتظر چی هستی؟ 
 همین الان وارد سایت شو و بازی مورد علاقت رو پیدا کن!
 
-<a href="https://origin-core.github.io/Farsi-Origin/">
+<a href="https://rtx-game.rtx-game.workers.dev/">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Gaming Animation Divider" />
 </a>
 
 <br><br>
 
-**[ 🌐 مشاهده لیست کامل بازی‌های فارسی‌شده ](https://origin-core.github.io/Farsi-Origin/)**
 
 </div>
 <br>
