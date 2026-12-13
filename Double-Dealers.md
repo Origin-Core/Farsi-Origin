@@ -1,37 +1,38 @@
+<!-- farsi-origin-title: کلاهبرداران -->
 <div>
-  <h2>🎮 Double Dealers — فارسی‌ساز بازی</h2>
-  <p><strong>FARSI ORIGIN × GOLD TEAM</strong></p>
-  <p>تجربه‌ای تازه از بازی <strong>Double Dealers</strong> با فارسی‌سازی ارائه‌شده توسط <strong>FARSI ORIGIN</strong> و هماهنگ‌شده با <strong>Gold Team</strong>.</p>
+  <h2>🎮 کلاهبرداران | Double Dealers</h2>
+  <p><strong>FARSI ORIGIN · Persian Localization</strong></p>
+  <p>فارسی‌ساز بازی <strong>کلاهبرداران (Double Dealers)</strong> در آرشیو FARSI ORIGIN. در این صفحه فایل فارسی‌ساز، اطلاعات محصول و مسیر تهیه نسخه اصلی بازی را پیدا می‌کنید.</p>
   <hr>
   <h2>🇮🇷 درباره فارسی‌ساز</h2>
-  <p>این بسته با هدف فراهم‌کردن تجربه‌ای فارسی‌تر از بازی Double Dealers آماده شده است. فایل فارسی‌ساز و کاور اختصاصی این محصول در آرشیو FARSI ORIGIN قرار گرفته‌اند تا دسترسی به محصول و اطلاعات آن از یک مسیر مشخص و ساده انجام شود.</p>
-  <p><strong>برند انتشار:</strong> FARSI ORIGIN</p>
-  <p><strong>هماهنگی محصول:</strong> Gold Team</p>
-  <p><strong>بازی:</strong> Double Dealers</p>
+  <p>این بسته برای فارسی‌سازی بازی <strong>Double Dealers</strong> ارائه شده است. فایل فارسی‌ساز و کاور محصول در مخزن FARSI ORIGIN قرار دارند و از همین کارت می‌توانید فایل مربوط به فارسی‌ساز را دریافت کنید.</p>
+  <p><strong>نام فارسی بازی:</strong> کلاهبرداران</p>
+  <p><strong>نام اصلی:</strong> Double Dealers</p>
+  <p><strong>ناشر فایل فارسی‌ساز:</strong> FARSI ORIGIN</p>
   <p><strong>نوع محصول:</strong> بسته فارسی‌سازی بازی</p>
   <hr>
-  <h2>🤝 هماهنگی با Gold Team</h2>
-  <p>اطلاعات و مرجع مرتبط با این فارسی‌ساز از طریق صفحه اختصاصی Double Dealers در وب‌سایت Gold Team در دسترس است. برای مشاهده جزئیات و بررسی اطلاعات هماهنگی محصول، از لینک زیر استفاده کنید:</p>
-  <p><a href="https://gold-team.org/double-dealers/" target="_blank" rel="noopener noreferrer" title="صفحه Double Dealers در وب‌سایت Gold Team">مشاهده صفحه Double Dealers در Gold Team ↗</a></p>
+  <h2>🕹️ تهیه نسخه اصلی بازی</h2>
+  <p>برای تهیه خود بازی <strong>Double Dealers</strong>، به وب‌سایت Gold Team مراجعه کنید. لینک زیر برای دریافت بازی اصلی است؛ فایل فارسی‌ساز را از همین مخزن FARSI ORIGIN دریافت کنید.</p>
+  <p><a href="https://gold-team.org/double-dealers/" target="_blank" rel="noopener noreferrer" title="تهیه بازی Double Dealers از Gold Team">تهیه بازی اصلی Double Dealers از سایت Gold Team ↗</a></p>
   <hr>
-  <h2>📦 راهنمای دریافت و نصب</h2>
+  <h2>📦 راهنمای دریافت و نصب فارسی‌ساز</h2>
   <ol>
-    <li>فایل فارسی‌ساز Double Dealers را از کارت همین محصول در مخزن FARSI ORIGIN دریافت کنید.</li>
+    <li>ابتدا نسخه بازی Double Dealers را از صفحه Gold Team تهیه و نصب کنید.</li>
+    <li>فایل فارسی‌ساز را از دکمه دریافت در همین صفحه دانلود کنید.</li>
     <li>فایل فشرده را استخراج کنید.</li>
-    <li>پیش از اعمال تغییرات، از فایل‌های اصلی بازی نسخه پشتیبان تهیه کنید.</li>
-    <li>راهنمای همراه بسته را مطالعه کنید و مراحل نصب را مطابق نسخه سازگار بازی انجام دهید.</li>
-    <li>پس از پایان نصب، بازی را اجرا و عملکرد فارسی‌سازی را بررسی کنید.</li>
+    <li>راهنمای داخل بسته را مطالعه کنید و مراحل نصب را مطابق دستورالعمل آن انجام دهید.</li>
+    <li>پیش از جایگزینی یا تغییر فایل‌های بازی، از فایل‌های اصلی نسخه پشتیبان تهیه کنید.</li>
   </ol>
-  <p><strong>نکته سازگاری:</strong> نسخه و بیلد دقیق بازی را پیش از نصب با اطلاعات صفحه مرجع Gold Team بررسی کنید. از نصب بسته روی نسخه‌ای که سازگاری آن تأیید نشده است خودداری کنید.</p>
+  <p><strong>نکته سازگاری:</strong> پیش از نصب، نسخه و بیلد بازی را با اطلاعات صفحه دریافت Gold Team و راهنمای همراه فارسی‌ساز مطابقت دهید. در صورت مشخص‌نبودن سازگاری نسخه، از نصب روی نسخه‌های دیگر خودداری کنید.</p>
   <hr>
-  <h2>🌐 راه‌های ارتباطی رسمی FARSI ORIGIN</h2>
-  <p>برای مشاهده خدمات و محصولات جدید، به وب‌سایت اصلی ما مراجعه کنید:</p>
-  <p><a href="https://rtx-game.rtx-game.workers.dev/" target="_blank" rel="noopener noreferrer" title="وب‌سایت اصلی FARSI ORIGIN">وب‌سایت اصلی FARSI ORIGIN ↗</a></p>
+  <h2>🌐 راه‌های ارتباطی FARSI ORIGIN</h2>
+  <p>وب‌سایت اصلی و خدمات FARSI ORIGIN:</p>
+  <p><a href="https://rtx-game.rtx-game.workers.dev/" target="_blank" rel="noopener noreferrer" title="وب‌سایت اصلی FARSI ORIGIN">ورود به وب‌سایت اصلی FARSI ORIGIN ↗</a></p>
   <p>کانال تلگرام برای اطلاعیه‌ها و پشتیبانی:</p>
   <p><a href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer" title="کانال رسمی تلگرام FARSI ORIGIN">تلگرام FARSI ORIGIN — @Mix_Develop ↗</a></p>
-  <p>ویدیوها و محتوای یوتیوب:</p>
+  <p>کانال یوتیوب:</p>
   <p><a href="https://youtube.com/@mixo_6" target="_blank" rel="noopener noreferrer" title="کانال یوتیوب FARSI ORIGIN">YouTube — @mixo_6 ↗</a></p>
   <hr>
   <p><strong>FARSI ORIGIN</strong> — بازی کن، کشف کن، فارسی تجربه کن.</p>
-  <p><em>Double Dealers Persian Localization · FARSI ORIGIN × GOLD TEAM</em></p>
+  <p><em>کلاهبرداران · Double Dealers Persian Localization</em></p>
 </div>
