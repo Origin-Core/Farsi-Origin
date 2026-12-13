@@ -690,10 +690,13 @@
       cover.onerror=function(){this.onerror=null;this.src=LOGO;};
       const body=document.getElementById("detail-content");
       body.innerHTML=product.rawDescription?markdownToHTML(product.rawDescription):"<p>"+escapeHTML(product.description)+"</p>";
-      document.getElementById("detail-actions").innerHTML=product.isPaid
+      const actionContainer=document.getElementById("detail-actions");
+      actionContainer.innerHTML=product.isPaid
         ?'<a class="btn btn-primary" href="'+TELEGRAM+'" target="_blank" rel="noopener noreferrer">درخواست نسخه ویژه ↗</a>'
-        :'<a class="btn btn-primary" href="'+escapeHTML(product.downloadURL)+'" target="_blank" rel="noopener noreferrer" data-download-redirect>دریافت فارسی‌ساز ↓</a>'+
-         '<a class="btn btn-quiet" href="https://gold-team.org/double-dealers/" target="_blank" rel="noopener noreferrer">تهیه بازی اصلی ↗</a>';
+        :'<a class="btn btn-primary" href="'+escapeHTML(product.downloadURL)+'" target="_blank" rel="noopener noreferrer" data-download-redirect>دریافت فارسی‌ساز ↓</a>';
+      if(product.key==="doubledealers"){
+        actionContainer.insertAdjacentHTML("beforeend",'<a class="btn btn-quiet" href="https://gold-team.org/double-dealers/" target="_blank" rel="noopener noreferrer">تهیه بازی اصلی از Gold Team ↗</a>');
+      }
       openOverlay("detail-modal");
     }
 
