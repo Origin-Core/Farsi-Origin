@@ -559,7 +559,7 @@
         else if(archiveExts.includes(ext))item.archive=file;
         else if(descExts.includes(ext))item.descriptionFile=file;
       });
-      return Array.from(map.values()).filter(function(item){return !!item.archive;}).sort(function(a,b){return a.displayName.localeCompare(b.displayName,"fa");});
+      return Array.from(map.values()).filter(function(item){return !!item.archive||!!item.descriptionFile;}).sort(function(a,b){return a.displayName.localeCompare(b.displayName,"fa");});
     }
     function observeCards(){
       const cards=grid.querySelectorAll(".game-card:not(.visible)");
@@ -608,7 +608,7 @@
           '<div class="card-body"><h3 class="card-title">'+escapeHTML(p.name)+' | فارسی‌ساز بازی</h3>'+
           (p.originalName&&p.originalName!==p.name?'<div class="card-original-name">'+escapeHTML(p.originalName)+'</div>':'')+
           '<p class="card-desc">'+escapeHTML(p.description||("دانلود فارسی‌ساز بازی "+p.name+" برای کامپیوتر؛ ارائه‌شده توسط FARSI ORIGIN."))+'</p>'+
-          '<div class="card-bottom"><div class="file-meta"><span>حجم فایل</span><strong>'+formatSize(p.archive.size)+'</strong></div>'+
+          '<div class="card-bottom"><div class="file-meta"><span>حجم فایل</span><strong>'+(p.archive?formatSize(p.archive.size):"دانلود ابری")+'</strong></div>'+
           '<div class="card-actions"><button class="card-more" type="button" data-detail="'+escapeHTML(p.key)+'">جزئیات</button>'+action+'</div></div></div></article>';
       }).join("");
       observeCards();
@@ -628,6 +628,13 @@
           p.rawDescription=text;
           const localizedTitle=text.match(/<!--\s*farsi-origin-title\s*:\s*([^\r\n]*?)\s*-->/i);
           if(localizedTitle&&localizedTitle[1].trim())p.name=localizedTitle[1].trim();
+          const externalDownload=text.match(/<!--\s*farsi-origin-download\s*:\s*(https:\/\/[^\s]+?)\s*-->/i);
+          if(externalDownload){
+            try{
+              const parsedDownload=new URL(externalDownload[1].trim());
+              if(parsedDownload.protocol==="https:")p.externalDownload=parsedDownload.href;
+            }catch(ignore){}
+          }
           const plain=toPlainText(text);
           p.description=plain.slice(0,230);
           p.seoDescription=(p.name+" ("+p.originalName+")، فارسی‌ساز بازی برای کامپیوتر؛ ارائه‌شده توسط FARSI ORIGIN. "+plain).slice(0,1100);
@@ -654,6 +661,8 @@
           };
         });
         await loadDescriptions();
+        products=products.filter(function(p){return !!p.archive||!!p.externalDownload;});
+        products.forEach(function(p){if(p.externalDownload)p.downloadURL=p.externalDownload;});
         products.sort(function(a,b){return a.name.localeCompare(b.name,"fa");});
         statGames.textContent=products.length.toLocaleString("fa-IR");
         updateCatalogSchema(products);
@@ -683,7 +692,7 @@
       document.getElementById("detail-title").textContent=product.name+" | فارسی‌ساز بازی";
       document.getElementById("detail-original").textContent=product.originalName||product.name;
       document.getElementById("detail-lead").textContent=product.description||("دریافت فارسی‌ساز "+product.name+" از آرشیو FARSI ORIGIN.");
-      document.getElementById("detail-size").textContent="حجم فایل · "+formatSize(product.archive.size);
+      document.getElementById("detail-size").textContent=product.archive?"حجم فایل · "+formatSize(product.archive.size):"میزبان فایل · Supabase";
       const cover=document.getElementById("detail-cover");
       cover.src=product.imageURL||LOGO;
       cover.alt="کاور بازی "+product.name+" ("+(product.originalName||"")+")";
