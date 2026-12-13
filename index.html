@@ -608,7 +608,7 @@
           '<div class="card-body"><h3 class="card-title">'+escapeHTML(p.name)+' | فارسی‌ساز بازی</h3>'+
           '<div class="card-original-name"'+(p.originalName&&p.originalName!==p.name?'':' aria-hidden="true"')+'>'+(p.originalName&&p.originalName!==p.name?escapeHTML(p.originalName):'&nbsp;')+'</div>'+
           '<p class="card-desc">'+escapeHTML(p.description||("دانلود فارسی‌ساز بازی "+p.name+" برای کامپیوتر؛ ارائه‌شده توسط FARSI ORIGIN."))+'</p>'+
-          '<div class="card-bottom"><div class="file-meta"><span>حجم فایل</span><strong>'+(p.archive?formatSize(p.archive.size):"دانلود ابری")+'</strong></div>'+
+          '<div class="card-bottom"><div class="file-meta"><span>حجم فایل</span><strong>'+(p.archive?formatSize(p.archive.size):(p.key==="bleedingnightmare"?"30 MB":"دانلود ابری"))+'</strong></div>'+
           '<div class="card-actions"><button class="card-more" type="button" data-detail="'+escapeHTML(p.key)+'">جزئیات</button>'+action+'</div></div></div></article>';
       }).join("");
       observeCards();
@@ -692,7 +692,7 @@
       document.getElementById("detail-title").textContent=product.name+" | فارسی‌ساز بازی";
       document.getElementById("detail-original").textContent=product.originalName||product.name;
       document.getElementById("detail-lead").textContent=product.description||("دریافت فارسی‌ساز "+product.name+" از آرشیو FARSI ORIGIN.");
-      document.getElementById("detail-size").textContent=product.archive?"حجم فایل · "+formatSize(product.archive.size):"میزبان فایل · Supabase";
+      document.getElementById("detail-size").textContent=product.archive?"حجم فایل · "+formatSize(product.archive.size):(product.key==="bleedingnightmare"?"حجم فایل · 30 MB":"میزبان فایل · Supabase");
       const cover=document.getElementById("detail-cover");
       cover.src=product.imageURL||LOGO;
       cover.alt="کاور بازی "+product.name+" ("+(product.originalName||"")+")";
@@ -705,6 +705,9 @@
         :'<a class="btn btn-primary" href="'+escapeHTML(product.downloadURL)+'" target="_blank" rel="noopener noreferrer" data-download-redirect>دریافت فارسی‌ساز ↓</a>';
       if(product.key==="doubledealers"){
         actionContainer.insertAdjacentHTML("beforeend",'<a class="btn btn-quiet" href="https://gold-team.org/double-dealers/" target="_blank" rel="noopener noreferrer">تهیه بازی اصلی از Gold Team ↗</a>');
+      }
+      if(product.key==="bleedingnightmare"){
+        actionContainer.insertAdjacentHTML("beforeend",'<a class="btn btn-quiet" href="https://dlfox.com/bleeding-nightmare/" target="_blank" rel="noopener noreferrer">تهیه بازی اصلی از DLFOX ↗</a>');
       }
       openOverlay("detail-modal");
     }
