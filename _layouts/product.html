@@ -1,116 +1,110 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title }} - دانلود فارسی‌ساز</title>
-    <style>
-        body { 
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
-            background-color: #f5f7fa; 
-            color: #333; 
-            margin: 0; 
-            padding: 20px; 
-            line-height: 1.8; 
-        }
-        .container { 
-            max-width: 800px; 
-            margin: 0 auto; 
-            background: #ffffff; 
-            padding: 30px; 
-            border-radius: 12px; 
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
-        }
-        h1 { 
-            color: #2c3e50; 
-            font-size: 24px;
-            border-bottom: 2px solid #3498db; 
-            padding-bottom: 10px; 
-            margin-top: 0;
-        }
-        .info-box { 
-            background-color: #eafaf1; 
-            padding: 15px 20px; 
-            border-radius: 8px; 
-            margin: 20px 0; 
-            border-right: 4px solid #27ae60; 
-            font-size: 16px;
-        }
-        .images-container { 
-            display: flex; 
-            gap: 15px; 
-            margin: 25px 0; 
-        }
-        .images-container img { 
-            width: calc(50% - 7.5px); 
-            height: auto;
-            border-radius: 8px; 
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1); 
-            object-fit: cover;
-            aspect-ratio: 16/9;
-            background-color: #eee;
-        }
-        h2 {
-            color: #34495e;
-            font-size: 20px;
-            margin-top: 30px;
-        }
-        .content-area {
-            font-size: 15px;
-            color: #555;
-            text-align: justify;
-        }
-        .download-section {
-            text-align: center; 
-            margin-top: 40px; 
-            padding-top: 20px;
-            border-top: 1px solid #eee;
-        }
-        .download-btn { 
-            display: inline-block; 
-            background: #3498db; 
-            color: white; 
-            padding: 15px 35px; 
-            text-decoration: none; 
-            border-radius: 8px; 
-            font-weight: bold; 
-            font-size: 18px;
-            transition: all 0.3s ease; 
-            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
-        }
-        .download-btn:hover { 
-            background: #2980b9; 
-            box-shadow: 0 6px 15px rgba(52, 152, 219, 0.4);
-            transform: translateY(-2px);
-        }
-    </style>
+  {% assign canonical_url = page.url | absolute_url %}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{ page.seo_title | default: page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="keywords" content="{{ page.keywords | escape }}">
+  <meta name="author" content="FARSI ORIGIN">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#070a10">
+  <link rel="canonical" href="{{ canonical_url }}">
+  <link rel="icon" type="image/png" href="{{ '/favicon.png' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Noto+Sans+Arabic:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <meta property="og:type" content="website"><meta property="og:locale" content="fa_IR"><meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="FARSI ORIGIN"><meta property="og:title" content="{{ page.seo_title | default: page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}"><meta property="og:url" content="{{ canonical_url }}"><meta property="og:image" content="{{ page.image }}">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{ page.seo_title | default: page.title | escape }}">
+  <meta name="twitter:description" content="{{ page.description | escape }}"><meta name="twitter:image" content="{{ page.image }}">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {"@type":"Organization","@id":"https://origin-core.github.io/Farsi-Origin/#organization","name":"FARSI ORIGIN","alternateName":["فارسی اوریجین","Farsi Origin"],"url":"https://origin-core.github.io/Farsi-Origin/","sameAs":["https://t.me/Mix_Develop","https://youtube.com/@mixo_6"]},
+      {"@type":"WebPage","@id":"{{ canonical_url }}#webpage","url":"{{ canonical_url }}","name":{{ page.seo_title | default: page.title | jsonify }},"description":{{ page.description | jsonify }},"inLanguage":["fa-IR","en"],"isPartOf":{"@type":"WebSite","@id":"https://origin-core.github.io/Farsi-Origin/#website","name":"FARSI ORIGIN","url":"https://origin-core.github.io/Farsi-Origin/"},"primaryImageOfPage":{"@type":"ImageObject","url":{{ page.image | jsonify }}}},
+      {"@type":"CreativeWork","@id":"{{ canonical_url }}#localization","name":{{ page.game_name_fa | append: " — فارسی‌ساز بازی" | jsonify }},"alternateName":[{{ page.game_name_en | append: " Persian Translation" | jsonify }},{{ page.game_name_en | append: " Persian Patch" | jsonify }},{{ page.game_name_en | append: " Farsi Localization" | jsonify }}],"url":"{{ canonical_url }}","image":{{ page.image | jsonify }},"inLanguage":"fa-IR","creator":{"@id":"https://origin-core.github.io/Farsi-Origin/#organization"},"about":{"@type":"VideoGame","name":{{ page.game_name_en | jsonify }}}},
+      {"@type":"BreadcrumbList","@id":"{{ canonical_url }}#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"FARSI ORIGIN","item":"https://origin-core.github.io/Farsi-Origin/"},{"@type":"ListItem","position":2,"name":"آرشیو فارسی‌سازها","item":"https://origin-core.github.io/Farsi-Origin/#library"},{"@type":"ListItem","position":3,"name":{{ page.game_name_fa | jsonify }},"item":"{{ canonical_url }}"}]}
+    ]
+  }
+  </script>
+  <style>
+    :root{color-scheme:dark;--bg:#070a10;--line:rgba(167,197,222,.15);--white:#f4f7fb;--cyan:#83deea;--violet:#b4a1ff;--gold:#e5cda0;--brand:'Space Grotesk',sans-serif;--body:'Noto Sans Arabic',sans-serif;--display:'Lalezar',sans-serif;--ease:cubic-bezier(.18,1,.28,1)}
+    *,*::before,*::after{box-sizing:border-box}@view-transition{navigation:auto}::view-transition-old(root){animation:page-out .28s ease both}::view-transition-new(root){animation:page-in .8s cubic-bezier(.16,1,.3,1) both}
+    html{scroll-behavior:smooth;scroll-padding-top:80px;background:var(--bg)}body{margin:0;min-height:100vh;overflow-x:hidden;background:linear-gradient(145deg,#07090e 0%,#0a0e16 52%,#080b12 100%);color:var(--white);font-family:var(--body);line-height:1.9;-webkit-font-smoothing:antialiased}
+    body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 18% 18%,rgba(80,143,166,.095),transparent 36%),radial-gradient(ellipse at 86% 76%,rgba(117,91,170,.10),transparent 36%)}
+    a{color:inherit;text-decoration:none}img{display:block;max-width:100%}::selection{background:var(--cyan);color:#071018}
+    .topbar{position:absolute;z-index:10;top:0;right:0;left:0;display:flex;align-items:center;justify-content:space-between;gap:18px;width:min(1440px,calc(100% - 54px));height:82px;margin:auto;border-bottom:1px solid rgba(184,207,230,.1)}
+    .brand{display:flex;align-items:center;gap:11px;font:700 1rem var(--brand);letter-spacing:-.025em;direction:ltr}.brand img{width:39px;height:39px;object-fit:contain;filter:drop-shadow(0 0 14px rgba(131,222,234,.28))}.brand span{color:var(--cyan)}
+    .top-links{display:flex;align-items:center;gap:10px}.top-link{display:inline-flex;align-items:center;justify-content:center;min-height:41px;padding:8px 14px;border:1px solid var(--line);border-radius:11px;background:rgba(255,255,255,.025);color:#c3d0df;font-size:.75rem;transition:all .3s ease}.top-link:hover{transform:translateY(-2px);border-color:rgba(131,222,234,.42);color:#fff;background:rgba(131,222,234,.07)}
+    .product-hero{position:relative;isolation:isolate;display:grid;align-items:center;min-height:100svh;padding:125px 0 85px;overflow:hidden;border-bottom:1px solid rgba(167,197,222,.1);background:radial-gradient(ellipse at 78% 45%,rgba(86,131,164,.13),transparent 38%),linear-gradient(115deg,#070a10 0%,#0b111b 55%,#090d15 100%)}
+    .product-hero::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(7,10,16,.12),rgba(7,10,16,0) 48%,rgba(7,10,16,.25)),radial-gradient(circle at 75% 48%,rgba(132,106,210,.12),transparent 35%)}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr);align-items:center;gap:clamp(34px,6vw,90px);width:min(1280px,calc(100% - 54px));margin:auto}
+    .hero-copy{position:relative;z-index:2;animation:copy-rise 1s var(--ease) .12s both}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border:1px solid rgba(131,222,234,.22);border-radius:999px;background:rgba(131,222,234,.05);color:var(--cyan);font:700 .68rem var(--brand);letter-spacing:.13em}.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 13px var(--cyan)}
+    .title{margin:22px 0 8px;font:400 clamp(2.7rem,6.1vw,6.1rem)/1.22 var(--display);letter-spacing:-.02em}.gradient{background:linear-gradient(105deg,#fff 5%,#b5eff1 46%,#c2b0ff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .original{margin:0 0 22px;color:#c5d2e0;font:600 clamp(.92rem,1.35vw,1.12rem) var(--brand);letter-spacing:.035em;direction:ltr;text-align:right}.lead{max-width:650px;margin:0;color:#b9c6d6;font-size:clamp(.95rem,1.25vw,1.08rem);line-height:2.25}
+    .meta-row{display:flex;flex-wrap:wrap;gap:9px;margin:23px 0 27px}.meta-pill{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:6px 11px;border:1px solid rgba(171,193,221,.15);border-radius:10px;background:rgba(255,255,255,.035);color:#d1deeb;font-size:.72rem}.meta-pill b{color:var(--gold);font:700 .75rem var(--brand)}
+    .actions{display:flex;flex-wrap:wrap;gap:11px}.action{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:53px;padding:11px 20px;overflow:hidden;border:1px solid transparent;border-radius:14px;font-weight:900;font-size:.85rem;transition:transform .35s var(--ease),box-shadow .35s ease,border-color .35s ease,background .35s ease}.action:hover{transform:translateY(-4px)}
+    .action-primary{color:#071218;background:linear-gradient(115deg,#d2f6f1,#83deea 52%,#b7a5ff);box-shadow:0 13px 36px rgba(96,198,215,.18)}.action-primary:hover{box-shadow:0 20px 48px rgba(96,198,215,.3)}
+    .action-secondary{border-color:rgba(179,162,255,.27);background:rgba(163,143,238,.07);color:#e0d7ff}.action-secondary:hover{border-color:rgba(179,162,255,.5);background:rgba(163,143,238,.13)}
+    .art-stage{position:relative;display:grid;place-items:center;min-height:510px;perspective:1200px;animation:art-enter 1.2s var(--ease) both}.art-halo{position:absolute;width:min(100%,520px);aspect-ratio:1;border:1px solid rgba(131,222,234,.15);border-radius:50%;box-shadow:inset 0 0 80px rgba(131,222,234,.04),0 0 90px rgba(131,222,234,.06);animation:halo-turn 38s linear infinite}
+    .art-halo::before,.art-halo::after{content:"";position:absolute;border:1px solid rgba(180,161,255,.16);border-radius:50%}.art-halo::before{inset:10%;border-style:dashed;animation:halo-turn 55s linear infinite reverse}.art-halo::after{inset:22%;border-color:rgba(131,222,234,.11)}
+    .cover-frame{position:relative;z-index:2;display:grid;place-items:center;width:min(84%,450px);aspect-ratio:4/5;padding:16px;overflow:hidden;border:1px solid rgba(182,204,233,.22);border-radius:26px;background:linear-gradient(145deg,rgba(25,36,53,.86),rgba(11,17,27,.92));box-shadow:0 36px 100px rgba(0,0,0,.58),0 0 55px rgba(131,222,234,.09);transform:rotateY(-7deg) rotateX(2deg);transition:transform 1s var(--ease),box-shadow .7s ease}.cover-frame:hover{transform:rotateY(0) rotateX(0) translateY(-7px);box-shadow:0 45px 115px rgba(0,0,0,.65),0 0 68px rgba(131,222,234,.15)}
+    .cover-frame img{width:100%;height:100%;object-fit:contain;object-position:center;filter:drop-shadow(0 17px 35px rgba(0,0,0,.34))}.art-caption{position:absolute;z-index:3;right:0;bottom:8%;padding:10px 14px;border:1px solid rgba(166,198,225,.19);border-radius:12px;background:rgba(8,13,22,.78);backdrop-filter:blur(16px);color:#d9e7f2;font:700 .68rem var(--brand);letter-spacing:.1em;box-shadow:0 15px 40px rgba(0,0,0,.25)}
+    .scroll-cue{position:absolute;bottom:25px;left:50%;display:grid;justify-items:center;gap:5px;transform:translateX(-50%);color:#73849a;font:600 .61rem var(--brand);letter-spacing:.16em}.scroll-cue span:last-child{width:1px;height:28px;background:linear-gradient(var(--cyan),transparent);animation:cue 1.7s ease-in-out infinite}
+    .content-wrap{width:min(1160px,calc(100% - 54px));margin:0 auto;padding:75px 0}.content-card{padding:clamp(24px,4.2vw,52px);border:1px solid var(--line);border-radius:26px;background:linear-gradient(145deg,rgba(18,28,42,.92),rgba(10,16,26,.94));box-shadow:0 28px 85px rgba(0,0,0,.26);animation:content-rise .9s var(--ease) .2s both}
+    .section-label{display:inline-flex;align-items:center;gap:9px;margin:0 0 18px;color:var(--cyan);font:700 .68rem var(--brand);letter-spacing:.15em}.section-label::before{content:"";width:24px;height:1px;background:linear-gradient(90deg,var(--cyan),var(--violet))}
+    .content-area{color:#c3cfde;font-size:.97rem;line-height:2.2}.content-area h1,.content-area h2,.content-area h3{margin:1.8em 0 .65em;color:#e5e9f4;font:400 1.75rem/1.5 var(--display)}.content-area h1:first-child,.content-area h2:first-child,.content-area h3:first-child{margin-top:0}.content-area h2{font-size:1.55rem}.content-area h3{font-size:1.25rem}.content-area p{margin:0 0 1.15em}.content-area strong,.content-area b{color:#fff;font-weight:900}
+    .content-area a{color:var(--cyan);font-weight:800;text-decoration:underline;text-decoration-color:rgba(131,222,234,.35);text-underline-offset:4px}.content-area a:hover{color:#fff}.content-area ul,.content-area ol{display:grid;gap:9px;margin:12px 0 23px;padding-right:25px}.content-area li{padding:8px 12px;border:1px solid rgba(162,190,218,.12);border-radius:11px;background:rgba(255,255,255,.025)}.content-area li::marker{color:var(--cyan)}
+    .content-area hr{height:1px;margin:28px 0;border:0;background:linear-gradient(90deg,transparent,rgba(131,222,234,.32),rgba(180,161,255,.3),transparent)}.content-area blockquote{margin:22px 0;padding:13px 18px;border-right:3px solid var(--violet);border-radius:0 12px 12px 0;background:rgba(180,161,255,.06);color:#d5cfff}
+    .english-index{width:min(1160px,calc(100% - 54px));margin:0 auto 75px;padding:27px 32px;border:1px solid rgba(131,222,234,.14);border-radius:20px;background:rgba(14,22,34,.76);color:#b9c8d8}.english-index h2{margin:0 0 10px;color:#d9e8f4;font:700 1.08rem var(--brand)}.english-index p{margin:0;line-height:1.9;font-size:.9rem}
+    .related{width:min(1160px,calc(100% - 54px));margin:0 auto 80px}.related-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:20px}.related-head h2{margin:0;font:400 2rem var(--display);color:#edf4fa}.related-head a{color:var(--cyan);font-size:.77rem}
+    .related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.related-card{display:flex;flex-direction:column;gap:7px;padding:18px;border:1px solid var(--line);border-radius:16px;background:rgba(17,26,40,.72);transition:transform .3s ease,border-color .3s ease,background .3s ease}.related-card:hover{transform:translateY(-5px);border-color:rgba(131,222,234,.35);background:rgba(28,41,58,.8)}.related-card strong{color:#eef5fb;font-size:.91rem}.related-card span{color:#99a9bc;font:600 .72rem var(--brand);direction:ltr;text-align:right}
+    .site-footer{padding:27px 20px 35px;border-top:1px solid rgba(167,197,222,.1);text-align:center;color:#8495a9;font-size:.75rem}.site-footer a{color:var(--cyan)}
+    @keyframes page-in{from{opacity:0;filter:blur(18px);transform:scale(1.025)}to{opacity:1;filter:blur(0);transform:scale(1)}}@keyframes page-out{to{opacity:0;filter:blur(8px);transform:scale(.985)}}@keyframes copy-rise{from{opacity:0;transform:translateY(38px);filter:blur(7px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}@keyframes art-enter{from{opacity:0;transform:translateX(-55px) scale(.91);filter:blur(12px)}to{opacity:1;transform:translateX(0) scale(1);filter:blur(0)}}@keyframes content-rise{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:translateY(0)}}@keyframes halo-turn{to{transform:rotate(360deg)}}@keyframes cue{0%,100%{opacity:.35;transform:scaleY(.65);transform-origin:top}50%{opacity:1;transform:scaleY(1);transform-origin:top}}
+    @media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1.08fr) minmax(260px,.92fr);gap:22px}.art-stage{min-height:410px}.cover-frame{width:90%}.title{font-size:clamp(2.5rem,6vw,4.6rem)}}
+    @media(max-width:700px){.topbar{width:calc(100% - 30px);height:70px}.brand img{width:34px;height:34px}.top-links{gap:6px}.top-link{min-height:37px;padding:6px 9px;font-size:.68rem}.hero-grid{grid-template-columns:1fr}.product-hero{min-height:auto;padding:112px 0 64px}.hero-copy{order:1}.art-stage{order:2;min-height:350px;margin-top:8px}.cover-frame{width:min(68%,330px);aspect-ratio:16/11}.title{font-size:clamp(2.65rem,12vw,4.2rem)}.original{text-align:right}.scroll-cue{display:none}.content-wrap{padding:42px 0}.content-card{padding:22px 18px}.english-index{margin-bottom:45px;padding:20px}.related{margin-bottom:50px}.related-grid{grid-template-columns:1fr 1fr}.related-head h2{font-size:1.6rem}}
+    @media(max-width:440px){.top-links .top-link:first-child{display:none}.related-grid{grid-template-columns:1fr}.art-stage{min-height:310px}.meta-row{gap:6px}.meta-pill{font-size:.66rem}.actions{display:grid;grid-template-columns:1fr}.action{width:100%}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+  </style>
 </head>
 <body>
-    <div class="container">
-        <!-- عنوان محصول -->
-        <h1>{{ page.title }}</h1>
-
-        <!-- بخش تصاویر -->
-        <div class="images-container">
-            <img src="{{ page.image1 }}" alt="تصویر اول {{ page.title }}">
-           
+  <header class="topbar">
+    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/bbbggg.png' | relative_url }}" alt="">FARSI<span>-ORIGIN</span></a>
+    <nav class="top-links" aria-label="پیوندهای صفحه"><a class="top-link" href="{{ '/' | relative_url }}#library">همهٔ فارسی‌سازها</a><a class="top-link" href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer">پشتیبانی ↗</a></nav>
+  </header>
+  <section class="product-hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">FARSI ORIGIN · PERSIAN GAME LOCALIZATION</span>
+        <h1 class="title gradient">{{ page.game_name_fa }} | فارسی‌ساز بازی</h1>
+        <p class="original">{{ page.game_name_en }} · Persian Localization</p>
+        <p class="lead">{{ page.description }}</p>
+        <div class="meta-row"><span class="meta-pill">✦ فارسی‌ساز آرشیو</span><span class="meta-pill">Windows / PC</span><span class="meta-pill">حجم فایل <b>{{ page.file_size }}</b></span></div>
+        <div class="actions">
+          <a class="action action-primary" href="{{ page.download_url }}" target="_blank" rel="noopener noreferrer" data-download-redirect>دانلود فارسی‌ساز <span aria-hidden="true">↓</span></a>
+          {% if page.source_url and page.source_url != "" %}<a class="action action-secondary" href="{{ page.source_url }}" target="_blank" rel="noopener noreferrer">تهیهٔ بازی اصلی از {{ page.source_label }} ↗</a>{% endif %}
+          <a class="action action-secondary" href="{{ '/' | relative_url }}#library">بازگشت به آرشیو</a>
         </div>
-
-        <!-- باکس اطلاعات نسخه -->
-        <div class="info-box">
-            <strong>نسخه هماهنگ شده:</strong> {{ page.version }}
-        </div>
-
-        <!-- توضیحات محصول -->
-        <h2>اطلاعات و توضیحات</h2>
-        <div class="content-area">
-            {{ content }}
-        </div>
-
-        <!-- دکمه دانلود -->
-        <div class="download-section">
-            <a href="{{ page.download_url }}" class="download-btn">دانلود مستقیم فارسی‌ساز</a>
-        </div>
+      </div>
+      <div class="art-stage"><div class="art-halo"></div><div class="cover-frame"><img src="{{ page.image }}" alt="کاور {{ page.game_name_fa }} ({{ page.game_name_en }}) — فارسی‌ساز FARSI ORIGIN" fetchpriority="high"></div><span class="art-caption">PRODUCT FILE · FA / PC</span></div>
     </div>
+    <div class="scroll-cue" aria-hidden="true"><span>EXPLORE DETAILS</span><span></span></div>
+  </section>
+  <main>
+    <div class="content-wrap" id="details"><article class="content-card"><p class="section-label">PRODUCT INFORMATION / راهنمای محصول</p><div class="content-area">{{ content }}</div></article></div>
+    <section class="english-index" lang="en" dir="ltr"><h2>{{ page.game_name_en }} Persian Patch &amp; Farsi Localization</h2><p>FARSI ORIGIN product page for {{ page.game_name_en }}. Find the Persian translation package, Farsi localization download, product details, and installation notes. This is the game localization download, not the original game. Search phrases: {{ page.game_name_en }} Persian Translation, {{ page.game_name_en }} Persian Patch, {{ page.game_name_en }} Farsi Localization.</p></section>
+    <section class="related" aria-labelledby="related-title"><div class="related-head"><h2 id="related-title">محصولات دیگر FARSI ORIGIN</h2><a href="{{ '/' | relative_url }}#library">مشاهدهٔ همه ↗</a></div>
+      <div class="related-grid">
+        {% assign product_pages = site.pages | where: "layout", "product" | sort: "game_name_fa" %}
+        {% for product in product_pages %}{% if product.url != page.url %}<a class="related-card" href="{{ product.url | relative_url }}"><strong>{{ product.game_name_fa }}</strong><span>{{ product.game_name_en }}</span></a>{% endif %}{% endfor %}
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><p><strong>FARSI ORIGIN</strong> · فارسی‌سازی بازی‌های ویدیویی</p><p><a href="{{ '/' | relative_url }}">آرشیو فارسی‌سازها</a> · <a href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer">تلگرام</a> · <a href="https://youtube.com/@mixo_6" target="_blank" rel="noopener noreferrer">یوتیوب</a></p></footer>
+  <script>document.addEventListener("click",function(event){var link=event.target.closest("[data-download-redirect]");if(link){window.setTimeout(function(){window.location.assign("https://rtx-game.rtx-game.workers.dev/");},650);}});</script>
 </body>
 </html>
