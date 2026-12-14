@@ -59,7 +59,32 @@ permalink: /
         "description":"فهرست فارسی‌سازهای بازی‌های کامپیوتری، کاورها، توضیحات، راهنما و لینک دریافت.",
         "inLanguage":"fa-IR",
         "isPartOf":{"@id":"https://origin-core.github.io/Farsi-Origin/#website"},
-        "mainEntity":{"@type":"ItemList","name":"فهرست فارسی‌سازهای FARSI ORIGIN","itemListElement":[]}
+        "mainEntity":{
+          "@type":"ItemList",
+          "name":"فهرست فارسی‌سازهای FARSI ORIGIN",
+          "itemListElement":[
+            {% assign seo_products = site.pages | where: "layout", "product" | sort: "game_name_fa" %}
+            {% for product in seo_products %}
+            {
+              "@type":"ListItem",
+              "position":{{ forloop.index }},
+              "item":{
+                "@type":"CreativeWork",
+                "name":{{ product.game_name_fa | append: " — فارسی‌ساز بازی" | jsonify }},
+                "alternateName":[
+                  {{ product.game_name_en | jsonify }},
+                  {{ product.game_name_en | append: " Persian Translation" | jsonify }},
+                  {{ product.game_name_en | append: " Persian Patch" | jsonify }}
+                ],
+                "url":{{ product.url | absolute_url | jsonify }},
+                "image":{{ product.image | jsonify }},
+                "inLanguage":"fa-IR",
+                "creator":{"@id":"https://origin-core.github.io/Farsi-Origin/#organization"}
+              }
+            }{% unless forloop.last %},{% endunless %}
+            {% endfor %}
+          ]
+        }
       }
     ]
   }
@@ -371,10 +396,31 @@ permalink: /
 
         <div class="catalog-meta">
           <span>فهرست فارسی‌سازهای منتشرشده</span>
-          <strong id="catalog-count">در حال اتصال به مخزن...</strong>
+          <strong id="catalog-count">{% assign catalog_products = site.pages | where: "layout", "product" %}{{ catalog_products.size }} محصول منتشرشده</strong>
         </div>
         <div class="catalog-grid" id="catalog-grid" aria-live="polite">
-          <div class="empty-state"><div class="empty-inner"><div class="empty-icon">✦</div><h3>در حال آماده‌سازی آرشیو</h3><p>در حال دریافت فهرست فایل‌ها از مخزن رسمی FARSI ORIGIN...</p></div></div>
+          {% assign catalog_products = site.pages | where: "layout", "product" | sort: "game_name_fa" %}
+          {% for product in catalog_products %}
+          <article class="game-card visible" id="{{ product.game_name_en | slugify }}" data-key="{{ product.game_name_en | slugify }}">
+            <div class="card-cover">
+              <img src="{{ product.image | escape }}" alt="کاور فارسی‌ساز {{ product.game_name_fa | escape }} ({{ product.game_name_en | escape }})" loading="lazy">
+              <span class="card-index">{{ forloop.index }}</span>
+              <span class="card-label">فارسی‌ساز بازی</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">{{ product.game_name_fa | escape }} | فارسی‌ساز بازی</h3>
+              <div class="card-original-name">{{ product.game_name_en | escape }}</div>
+              <p class="card-desc">{{ product.description | escape }}</p>
+              <div class="card-bottom">
+                <div class="file-meta"><span>حجم فایل</span><strong>{{ product.file_size | escape }}</strong></div>
+                <div class="card-actions">
+                  <a class="card-more" href="{{ product.url | relative_url }}">صفحه محصول <span aria-hidden="true">↗</span></a>
+                  <a class="card-download" href="{{ product.download_url | escape }}" target="_blank" rel="noopener noreferrer" data-download-redirect>دانلود <span aria-hidden="true">↓</span></a>
+                </div>
+              </div>
+            </div>
+          </article>
+          {% endfor %}
         </div>
         <noscript>
           <div class="empty-state">
@@ -701,8 +747,13 @@ permalink: /
         updateCatalogSchema(products);
         renderProducts();
       }catch(error){
-        countLabel.textContent="اتصال به مخزن برقرار نشد";
-        grid.innerHTML=emptyMarkup("بارگذاری مخزن با مشکل روبه‌رو شد","اتصال به GitHub ناموفق بود. اتصال اینترنت را بررسی کن و صفحه را دوباره بارگذاری کن.");
+        const staticCards=grid.querySelectorAll(".game-card").length;
+        countLabel.textContent=staticCards
+          ? staticCards+" محصول · فهرست ایستا"
+          : "اتصال به مخزن برقرار نشد";
+        if(!staticCards){
+          grid.innerHTML=emptyMarkup("بارگذاری مخزن با مشکل روبه‌رو شد","اتصال به GitHub ناموفق بود. اتصال اینترنت را بررسی کن و صفحه را دوباره بارگذاری کن.");
+        }
       }
     }
     function openOverlay(id){
