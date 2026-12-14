@@ -736,7 +736,7 @@ permalink: /
           };
         });
         await loadDescriptions();
-        products=products.filter(function(p){return !!p.archive||!!p.externalDownload;});
+        products=products.filter(function(p){return !!p.archive||!!p.externalDownload||p.key==="bleedingnightmare";});
         products.forEach(function(p){
           if(p.externalDownload)p.downloadURL=p.externalDownload;
           if(p.pageSlug)p.slug=p.pageSlug;
