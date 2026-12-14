@@ -1,11 +1,15 @@
+---
+layout: null
+permalink: /
+---
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Farsi-Origin | فارسی‌سازی بازی‌های ویدیویی</title>
-  <meta name="description" content="فارسی‌سازی بازی‌های ویدیویی — فارسی اوریجین (Farsi-Origin)، آرشیو و دانلود فارسی‌ساز بازی‌های کامپیوتری برای Windows و PC.">
-  <meta name="keywords" content="فارسی ساز بازی, دانلود فارسی ساز, فارسی سازی بازی, فارسی اوریجین, Farsi Origin, Farsi-Origin, Persian Localization, فارسی ساز کامپیوتر">
+  <title>فارسی اوریجین (FARSI ORIGIN) | دانلود فارسی‌ساز بازی‌های کامپیوتری</title>
+  <meta name="description" content="FARSI ORIGIN (فارسی اوریجین)؛ آرشیو فارسی‌ساز بازی‌های ویدیویی، دانلود Persian Game Localization و Farsi Patch برای Windows و PC.">
+  <meta name="keywords" content="فارسی ساز فارسی اوریجین, فارسی‌ساز FARSI ORIGIN, دانلود فارسی ساز بازی, فارسی سازی بازی کامپیوتری, فارسی ساز بازی های PC, فارسی ساز ویندوز, Farsi Origin, FARSI ORIGIN, Farsi-Origin, Persian Game Localization, Persian Translation Patch, Farsi Game Patch, دانلود فارسی‌ساز بازی">
   <meta name="author" content="FARSI ORIGIN">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#080b14">
@@ -18,13 +22,13 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fa_IR">
   <meta property="og:site_name" content="FARSI ORIGIN">
-  <meta property="og:title" content="Farsi-Origin | فارسی‌سازی بازی‌های ویدیویی">
-  <meta property="og:description" content="آرشیو فارسی‌ساز بازی‌های کامپیوتری؛ مشاهده کاورها، اطلاعات، راهنمای نصب و دریافت فایل‌ها.">
+  <meta property="og:title" content="فارسی اوریجین (FARSI ORIGIN) | دانلود فارسی‌ساز بازی‌های کامپیوتری">
+  <meta property="og:description" content="آرشیو فارسی‌ساز بازی‌های ویدیویی؛ فارسی اوریجین، Persian Game Localization و Farsi Patch برای Windows و PC.">
   <meta property="og:url" content="https://origin-core.github.io/Farsi-Origin/">
   <meta property="og:image" content="https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/dddmmm.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Farsi-Origin | فارسی‌سازی بازی‌های ویدیویی">
-  <meta name="twitter:description" content="آرشیو و دانلود فارسی‌ساز بازی‌های کامپیوتری از FARSI ORIGIN.">
+  <meta name="twitter:title" content="فارسی اوریجین (FARSI ORIGIN) | دانلود فارسی‌ساز بازی‌های کامپیوتری">
+  <meta name="twitter:description" content="آرشیو دانلود فارسی‌ساز بازی‌های ویدیویی از فارسی اوریجین (FARSI ORIGIN).">
   <meta name="twitter:image" content="https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/dddmmm.png">
 
   <script type="application/ld+json" id="site-jsonld">
@@ -74,10 +78,15 @@
       --brand:'Space Grotesk',sans-serif;
     }
     *,*::before,*::after{box-sizing:border-box}
+    @view-transition{navigation:auto}
+    ::view-transition-old(root){animation:page-out .24s ease both}
+    ::view-transition-new(root){animation:page-in .65s cubic-bezier(.16,1,.3,1) both}
+    @keyframes page-in{from{opacity:0;filter:blur(12px);transform:scale(1.015)}to{opacity:1;filter:blur(0);transform:scale(1)}}
+    @keyframes page-out{to{opacity:0;filter:blur(7px);transform:scale(.99)}}
     html{scroll-behavior:smooth;scroll-padding-top:92px;background:var(--void)}
     body{margin:0;min-height:100vh;overflow-x:hidden;background:var(--void);color:var(--white);font-family:var(--body);line-height:1.85;-webkit-font-smoothing:antialiased}
-    body::before{content:"";position:fixed;inset:0;z-index:-3;pointer-events:none;background:radial-gradient(ellipse at 82% 0%,rgba(62,115,176,.20),transparent 40%),radial-gradient(ellipse at 4% 43%,rgba(121,85,161,.15),transparent 40%),radial-gradient(ellipse at 85% 95%,rgba(66,151,167,.10),transparent 34%),var(--void)}
-    body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.17;background-image:linear-gradient(rgba(178,209,231,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(178,209,231,.045) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(to bottom,#000,transparent 78%)}
+    body::before{content:"";position:fixed;inset:0;z-index:-3;pointer-events:none;background:linear-gradient(145deg,#07090f 0%,#0a0e16 54%,#080b12 100%)}
+    body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.035;background-image:linear-gradient(rgba(178,209,231,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(178,209,231,.045) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,#000,transparent 78%)}
     a{color:inherit;text-decoration:none}button,input{font:inherit}button{color:inherit}img{display:block;max-width:100%}
     ::selection{background:var(--ice);color:#071018}
     .container{width:min(1440px,calc(100% - 64px));margin-inline:auto}
@@ -124,7 +133,7 @@
 
     /* Hero */
     .hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:132px 0 80px;overflow:hidden;isolation:isolate}
-    .hero::before{content:"";position:absolute;z-index:-2;inset:0;background:linear-gradient(90deg,rgba(8,11,20,.94) 0%,rgba(8,11,20,.76) 46%,rgba(8,11,20,.23) 100%),url("https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/dddmmm.png") center right/cover no-repeat;opacity:.63;mask-image:linear-gradient(to bottom,#000 64%,transparent 100%)}
+    .hero::before{content:"";position:absolute;z-index:-2;inset:0;background:radial-gradient(ellipse at 78% 42%,rgba(65,111,135,.13),transparent 44%),linear-gradient(135deg,#07090f 0%,#0b1019 56%,#080b12 100%);opacity:1;mask-image:linear-gradient(to bottom,#000 70%,transparent 100%)}
     .hero::after{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 77% 42%,rgba(117,126,207,.18),transparent 42%),linear-gradient(to bottom,transparent 70%,var(--void) 100%)}
     .hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);align-items:center;gap:clamp(32px,6vw,90px)}
     .hero-copy{position:relative;z-index:2;max-width:760px}
@@ -367,6 +376,20 @@
         <div class="catalog-grid" id="catalog-grid" aria-live="polite">
           <div class="empty-state"><div class="empty-inner"><div class="empty-icon">✦</div><h3>در حال آماده‌سازی آرشیو</h3><p>در حال دریافت فهرست فایل‌ها از مخزن رسمی FARSI ORIGIN...</p></div></div>
         </div>
+        <noscript>
+          <div class="empty-state">
+            <div class="empty-inner">
+              <h3>صفحه‌های مستقل فارسی‌سازها</h3>
+              <p>برای مشاهدهٔ اطلاعات هر محصول، صفحهٔ اختصاصی آن را باز کنید:</p>
+              <ul>
+                {% assign product_pages = site.pages | where: "layout", "product" | sort: "game_name_fa" %}
+                {% for product in product_pages %}
+                <li><a href="{{ product.url | relative_url }}">{{ product.game_name_fa }} — {{ product.game_name_en }} Persian Patch</a></li>
+                {% endfor %}
+              </ul>
+            </div>
+          </div>
+        </noscript>
       </div>
     </section>
 
@@ -461,6 +484,7 @@
     const BRANCH="main";
     const API="https://api.github.com/repos/"+OWNER+"/"+REPO+"/git/trees/"+BRANCH+"?recursive=1";
     const MAIN_SITE="https://rtx-game.rtx-game.workers.dev/";
+    const SITE_BASE="https://origin-core.github.io/Farsi-Origin";
     const TELEGRAM="https://t.me/Mix_Develop";
     const LOGO="https://raw.githubusercontent.com/"+OWNER+"/"+REPO+"/"+BRANCH+"/bbbggg.png";
     const grid=document.getElementById("catalog-grid");
@@ -531,7 +555,7 @@
         "@graph":[
           {"@type":"WebSite","@id":"https://origin-core.github.io/Farsi-Origin/#website","url":"https://origin-core.github.io/Farsi-Origin/","name":"Farsi-Origin","alternateName":["FARSI ORIGIN","فارسی اوریجین"],"inLanguage":"fa-IR","description":"آرشیو و دانلود فارسی‌ساز بازی‌های ویدیویی برای Windows و PC."},
           {"@type":"Organization","@id":"https://origin-core.github.io/Farsi-Origin/#organization","name":"FARSI ORIGIN","url":"https://origin-core.github.io/Farsi-Origin/","sameAs":[TELEGRAM,"https://youtube.com/@mixo_6"]},
-          {"@type":"CollectionPage","@id":"https://origin-core.github.io/Farsi-Origin/#collection","url":"https://origin-core.github.io/Farsi-Origin/","name":"مخزن فارسی‌ساز بازی‌ها | Farsi-Origin","description":"فهرست فارسی‌سازهای بازی‌های کامپیوتری، اطلاعات سازگاری و لینک دریافت.","inLanguage":"fa-IR","isPartOf":{"@id":"https://origin-core.github.io/Farsi-Origin/#website"},"mainEntity":{"@type":"ItemList","name":"فهرست فارسی‌سازهای FARSI ORIGIN","numberOfItems":list.length,"itemListElement":list.map(function(p,index){return {"@type":"ListItem","position":index+1,"item":{"@type":"SoftwareApplication","name":p.name+" — فارسی‌ساز","alternateName":p.originalName&&p.originalName!==p.name?p.originalName:undefined,"applicationCategory":"GameApplication","operatingSystem":"Windows","description":p.seoDescription||p.description||("فارسی‌ساز بازی "+p.name+" برای کامپیوتر؛ ارائه‌شده توسط FARSI ORIGIN."),"image":p.imageURL,"url":"https://origin-core.github.io/Farsi-Origin/#"+p.slug}};})}}
+          {"@type":"CollectionPage","@id":"https://origin-core.github.io/Farsi-Origin/#collection","url":"https://origin-core.github.io/Farsi-Origin/","name":"مخزن فارسی‌ساز بازی‌ها | Farsi-Origin","description":"فهرست فارسی‌سازهای بازی‌های کامپیوتری، اطلاعات سازگاری و لینک دریافت.","inLanguage":"fa-IR","isPartOf":{"@id":"https://origin-core.github.io/Farsi-Origin/#website"},"mainEntity":{"@type":"ItemList","name":"فهرست فارسی‌سازهای FARSI ORIGIN","numberOfItems":list.length,"itemListElement":list.map(function(p,index){return {"@type":"ListItem","position":index+1,"item":{"@type":"SoftwareApplication","name":p.name+" — فارسی‌ساز","alternateName":p.originalName&&p.originalName!==p.name?p.originalName:undefined,"applicationCategory":"GameApplication","operatingSystem":"Windows","description":p.seoDescription||p.description||("فارسی‌ساز بازی "+p.name+" برای کامپیوتر؛ ارائه‌شده توسط FARSI ORIGIN."),"image":p.imageURL,"url":p.pageURL||("https://origin-core.github.io/Farsi-Origin/#"+p.slug)}};})}}
         ]
       };
       element.textContent=JSON.stringify(graph);
@@ -609,7 +633,7 @@
           '<div class="card-original-name"'+(p.originalName&&p.originalName!==p.name?'':' aria-hidden="true"')+'>'+(p.originalName&&p.originalName!==p.name?escapeHTML(p.originalName):'&nbsp;')+'</div>'+
           '<p class="card-desc">'+escapeHTML(p.description||("دانلود فارسی‌ساز بازی "+p.name+" برای کامپیوتر؛ ارائه‌شده توسط FARSI ORIGIN."))+'</p>'+
           '<div class="card-bottom"><div class="file-meta"><span>حجم فایل</span><strong>'+(p.archive?formatSize(p.archive.size):(p.key==="bleedingnightmare"?"30 MB":"دانلود ابری"))+'</strong></div>'+
-          '<div class="card-actions"><button class="card-more" type="button" data-detail="'+escapeHTML(p.key)+'">جزئیات</button>'+action+'</div></div></div></article>';
+          '<div class="card-actions"><a class="card-more" href="'+escapeHTML(p.pageURL)+'">صفحه محصول <span aria-hidden="true">↗</span></a>'+action+'</div></div></div></article>';
       }).join("");
       observeCards();
       attachTilt();
@@ -625,9 +649,14 @@
           const response=await fetch(rawURL(p.descriptionFile.path),{cache:"no-cache"});
           if(!response.ok)throw new Error("description");
           const text=await response.text();
-          p.rawDescription=text;
+          const cleanText=text.replace(/^---[ \t]*\r?\n[\s\S]*?\r?\n---[ \t]*(?:\r?\n|$)/,"");
+          p.rawDescription=cleanText;
           const localizedTitle=text.match(/<!--\s*farsi-origin-title\s*:\s*([^\r\n]*?)\s*-->/i);
           if(localizedTitle&&localizedTitle[1].trim())p.name=localizedTitle[1].trim();
+          const originalTitle=text.match(/<!--\s*farsi-origin-original\s*:\s*([^\r\n]*?)\s*-->/i);
+          if(originalTitle&&originalTitle[1].trim())p.originalName=originalTitle[1].trim();
+          const pageSlug=text.match(/<!--\s*farsi-origin-slug\s*:\s*([a-z0-9-]+)\s*-->/i);
+          if(pageSlug&&pageSlug[1].trim())p.pageSlug=pageSlug[1].trim();
           const externalDownload=text.match(/<!--\s*farsi-origin-download\s*:\s*(https:\/\/[^\s]+?)\s*-->/i);
           if(externalDownload){
             try{
@@ -635,7 +664,7 @@
               if(parsedDownload.protocol==="https:")p.externalDownload=parsedDownload.href;
             }catch(ignore){}
           }
-          const plain=toPlainText(text);
+          const plain=toPlainText(cleanText);
           p.description=plain.slice(0,230);
           p.seoDescription=(p.name+" ("+p.originalName+")، فارسی‌ساز بازی برای کامپیوتر؛ ارائه‌شده توسط FARSI ORIGIN. "+plain).slice(0,1100);
           if(!p.description)p.description="فارسی‌ساز بازی "+p.name+" برای کامپیوتر.";
@@ -662,7 +691,11 @@
         });
         await loadDescriptions();
         products=products.filter(function(p){return !!p.archive||!!p.externalDownload;});
-        products.forEach(function(p){if(p.externalDownload)p.downloadURL=p.externalDownload;});
+        products.forEach(function(p){
+          if(p.externalDownload)p.downloadURL=p.externalDownload;
+          if(p.pageSlug)p.slug=p.pageSlug;
+          p.pageURL=SITE_BASE+"/games/"+(p.pageSlug||slug(p.key))+"/";
+        });
         products.sort(function(a,b){return a.name.localeCompare(b.name,"fa");});
         statGames.textContent=products.length.toLocaleString("fa-IR");
         updateCatalogSchema(products);
