@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://origin-core.github.io/Farsi-Origin/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://origin-core.github.io/Farsi-Origin/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://origin-core.github.io/Farsi-Origin/games/bleeding-nightmare/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.9</priority><image:image><image:loc>https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/BleedingNightmare.png</image:loc><image:title>کابوس خونی | Bleeding Nightmare فارسی‌ساز</image:title></image:image></url>
+  <url><loc>https://origin-core.github.io/Farsi-Origin/games/double-dealers/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.9</priority><image:image><image:loc>https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/Double-Dealers.jpg</image:loc><image:title>کلاهبرداران | Double Dealers فارسی‌ساز</image:title></image:image></url>
+  <url><loc>https://origin-core.github.io/Farsi-Origin/games/going-my-way/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.9</priority><image:image><image:loc>https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/GoingMyWay.jpg</image:loc><image:title>هم‌سفر هستیم؟ | Going My Way? فارسی‌ساز</image:title></image:image></url>
 </urlset>
