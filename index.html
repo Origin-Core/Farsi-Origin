@@ -356,7 +356,7 @@ permalink: /
           </div>
           <div class="hero-foot"><span class="live-dot"></span><span>آرشیو FARSI ORIGIN · Windows / PC</span><span>✦</span><span>کانال: @Mix_Develop</span></div>
           <div class="hero-stats">
-            <div class="stat"><strong id="stat-games">۰</strong><span>فارسی‌ساز در مخزن</span></div>
+            <div class="stat"><strong id="stat-games">{% assign catalog_products = site.pages | where: "layout", "product" %}{{ catalog_products.size }}</strong><span>فارسی‌ساز در مخزن</span></div>
             <div class="stat"><strong>PC</strong><span>پلتفرم اصلی</span></div>
             <div class="stat"><strong>FA</strong><span>زبان فارسی</span></div>
           </div>
