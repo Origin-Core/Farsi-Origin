@@ -17,6 +17,7 @@ keywords: "کابوس خونی, فارسی ساز کابوس خونی, دانل�
 <!-- farsi-origin-title: کابوس خونی -->
 <!-- farsi-origin-original: Bleeding Nightmare -->
 <!-- farsi-origin-slug: bleeding-nightmare -->
+<!-- farsi-origin-download: https://kcsmtywrizaoeyvogezf.supabase.co/storage/v1/object/public/game-downloads/BleedingNightmare.zip -->
 
 <article lang="fa" dir="rtl">
   <h2>دانلود فارسی‌ساز کابوس خونی | Bleeding Nightmare</h2>
