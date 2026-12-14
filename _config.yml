@@ -1,4 +1,10 @@
-name: "FARSI_ORIGIN"
-description: "تجربه بازی با زبان شیرین فارسی"
+name: "FARSI ORIGIN"
+title: "FARSI ORIGIN | فارسی‌ساز بازی‌های ویدیویی"
+description: "آرشیو رسمی فارسی‌ساز بازی‌های ویدیویی؛ فارسی اوریجین، Farsi Origin Persian Game Localization."
+url: "https://origin-core.github.io"
+baseurl: "/Farsi-Origin"
+lang: "fa-IR"
 markdown: kramdown
 theme: jekyll-theme-primer
+permalink: pretty
+author: "FARSI ORIGIN"
