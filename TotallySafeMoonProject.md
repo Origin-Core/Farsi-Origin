@@ -6,7 +6,7 @@ description: "معرفی و دریافت فارسی‌ساز Totally Safe Moon P
 game_name_fa: "پروژهٔ ماه کاملاً امن"
 game_name_en: "Totally Safe Moon Project"
 permalink: "/games/totally-safe-moon-project/"
-image: "https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/bbbggg.png"
+image: "https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/TotallySafeMoonProject.webp"
 download_url: "https://rtx-game.rtx-game.workers.dev/"
 source_label: "RTX GAME"
 file_size: "1.9 MB"
