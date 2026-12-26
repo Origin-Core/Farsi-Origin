@@ -17,7 +17,6 @@ keywords: "فارسی ساز ScaryTrucker, فارسی‌ساز ScaryTrucker, د�
 <!-- farsi-origin-title: راننده کامیون ترسناک -->
 <!-- farsi-origin-original: ScaryTrucker -->
 <!-- farsi-origin-slug: scary-trucker -->
-<!-- farsi-origin-download: https://github.com/Origin-Core/Farsi-Origin/raw/refs/heads/main/ScaryTrucker.zip -->
 
 # دانلود فارسی‌ساز راننده کامیون ترسناک | ScaryTrucker
 
