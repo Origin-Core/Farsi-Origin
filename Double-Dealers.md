@@ -30,8 +30,6 @@ keywords: "کلاهبرداران, فارسی ساز کلاهبرداران, د�
   <h2>راهنمای دانلود و نصب فارسی‌ساز</h2>
   <ol><li>ابتدا نسخهٔ بازی را از منبع موردنظر تهیه و نصب کنید.</li><li>فایل فارسی‌ساز را از دکمهٔ دریافت در ابتدای این صفحه دانلود کنید.</li><li>فایل ZIP را استخراج کنید.</li><li>راهنمای داخل بسته را مطالعه کرده و مراحل مخصوص بازی را دنبال کنید.</li><li>پیش از جایگزین‌کردن فایل‌ها، از فایل‌های اصلی بازی پشتیبان بگیرید.</li></ol>
   <p><strong>سازگاری:</strong> نسخه و بیلد بازی را با راهنمای همراه فارسی‌ساز تطبیق دهید. در صورت نامشخص‌بودن سازگاری، از نصب بسته روی نسخه‌های دیگر خودداری کنید.</p>
-  <hr><h2 lang="en" dir="ltr">Double Dealers Persian Translation — English information</h2>
-  <div lang="en" dir="ltr"><p>This is the dedicated <strong>Double Dealers Persian localization</strong> page by FARSI ORIGIN. Find the Double Dealers Persian patch download, package details, and installation instructions here.</p><p>Relevant English search terms include <strong>Double Dealers Persian Translation</strong>, <strong>Double Dealers Persian Patch</strong>, <strong>Double Dealers Farsi localization</strong>, and <strong>Persian language mod for Double Dealers</strong>. The patch is a localization package, not the original game.</p></div>
-  <hr><h2>ارتباط با FARSI ORIGIN</h2>
+<hr><h2>ارتباط با FARSI ORIGIN</h2>
   <p>آخرین اطلاعیه‌ها و پشتیبانی در <a href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer">تلگرام FARSI ORIGIN</a> منتشر می‌شود. برای مشاهدهٔ بقیهٔ محصولات به <a href="https://origin-core.github.io/Farsi-Origin/">آرشیو فارسی‌سازها</a> برگردید.</p>
 </article>

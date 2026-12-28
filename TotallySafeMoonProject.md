@@ -60,11 +60,4 @@ keywords: "فارسی ساز پروژه ماه کاملاً امن, فارسی�
   <h2>وضعیت نسخهٔ بتا و گزارش ایراد</h2>
   <p>این فارسی‌ساز در حال حاضر <strong>نسخهٔ بتا و آزمایشی</strong> است؛ بنابراین ممکن است بعضی ترجمه‌ها، دیالوگ‌ها، چینش متن‌ها یا بخش‌هایی از رابط کاربری هنوز ایراد داشته باشند. برای گزارش مشکل، نام بخش بازی، تصویر صفحه و در صورت امکان گزارش BepInEx را ارسال کنید.</p>
   <p>برای خبرها و پشتیبانی بستهٔ RTX GAME به <a href="https://t.me/RTX_GAME_ir" target="_blank" rel="noopener noreferrer">کانال تلگرام RTX GAME</a> مراجعه کنید. سایر محصولات در <a href="https://origin-core.github.io/Farsi-Origin/">آرشیو فارسی‌سازهای FARSI ORIGIN</a> قرار دارند.</p>
-  <hr>
-  <h2 lang="en" dir="ltr">Totally Safe Moon Project Persian Patch — English information</h2>
-  <div lang="en" dir="ltr">
-    <p>Find the <strong>Totally Safe Moon Project Persian Translation</strong> from FARSI ORIGIN. The package includes the RTXG-AME v1.0.2 installer and an offline Persian installation guide. It targets 64-bit Windows and the Unity Mono setup.</p>
-    <p><strong>Beta notice:</strong> This is an experimental release. Some translations, dialogue, text layout, or user-interface elements may still contain issues. BepInEx 5 is installed automatically by the installer when it is not already present. Do not use the IL2CPP build.</p>
-    <p>Search terms: Totally Safe Moon Project Persian, Totally Safe Moon Project Persian Translation, Totally Safe Moon Project Persian Patch, Totally Safe Moon Project Farsi, Persian language patch, RTXG-AME.</p>
-  </div>
 </article>

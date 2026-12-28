@@ -27,8 +27,6 @@ keywords: "هم سفر هستیم, هم‌سفر هستیم, فارسی ساز �
   <hr><h2>نحوهٔ دریافت و نصب فارسی‌ساز Going My Way?</h2>
   <ol><li>فایل ZIP فارسی‌ساز را از دکمهٔ دریافت در ابتدای صفحه دانلود کنید.</li><li>پس از اتمام دانلود، محتویات فایل فشرده را استخراج کنید.</li><li>راهنمای نصب همراه بسته را بخوانید و مراحل مخصوص بازی را انجام دهید.</li><li>قبل از تغییر فایل‌های بازی، از نسخهٔ اصلی پشتیبان تهیه کنید.</li></ol>
   <p><strong>اطلاعات سازگاری:</strong> جزئیات نسخهٔ سازگار و روش نصب دقیق باید از راهنمای داخل بسته بررسی شود. این صفحه نسخه‌ای را بدون اطلاعات تأییدشده، سازگار اعلام نمی‌کند.</p>
-  <hr><h2 lang="en" dir="ltr">Going My Way? Persian Translation — English information</h2>
-  <div lang="en" dir="ltr"><p>FARSI ORIGIN lists the <strong>Going My Way? Persian localization package</strong> on this dedicated page. Use the download link to get the localization archive, then follow the installation guide included in the package.</p><p>Find this release with searches such as <strong>Going My Way? Persian Translation</strong>, <strong>Going My Way Persian Patch</strong>, <strong>Going My Way Farsi localization</strong>, and <strong>Persian language patch for Going My Way</strong>.</p></div>
-  <hr><h2>پشتیبانی و محصولات بیشتر</h2>
+<hr><h2>پشتیبانی و محصولات بیشتر</h2>
   <p>برای اطلاع از نسخه‌های جدید و دریافت پشتیبانی، به <a href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer">کانال تلگرام FARSI ORIGIN</a> سر بزنید. فهرست سایر فارسی‌سازها در <a href="https://origin-core.github.io/Farsi-Origin/">صفحهٔ اصلی آرشیو</a> قرار دارد.</p>
 </article>

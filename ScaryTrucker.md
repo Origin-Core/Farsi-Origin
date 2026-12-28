@@ -67,12 +67,6 @@ keywords: "فارسی ساز ScaryTrucker, فارسی‌ساز ScaryTrucker, د�
 
 ---
 
-## ScaryTrucker Persian Translation — English
-
-FARSI ORIGIN provides the **ScaryTrucker Persian localization** created by **MiXO6**. Download the ScaryTrucker Persian Patch as a ZIP archive, extract it, run `MiXO6_ScaryTrucker_Persian_Setup_v1.2.0.exe`, launch the game, and select **Persian** from the in-game **Language** settings.
-
-This page covers common title variations and searches including **ScaryTrucker Persian**, **Scary Trucker Persian Patch**, **Scary-Trucker Farsi**, **ScaryTrucker Persian Translation**, and **Scary Trucker Farsi Localization**. The download is the Persian localization installer, not the original game.
-
 ---
 
 ## پشتیبانی و دریافت به‌روزرسانی‌ها

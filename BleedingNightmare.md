@@ -37,10 +37,7 @@ keywords: "کابوس خونی, فارسی ساز کابوس خونی, دانل�
   <h2>تهیهٔ نسخهٔ اصلی بازی</h2>
   <p>لینک زیر برای مراجعه به صفحهٔ بازی اصلی در DLFOX است. این لینک، منبع تهیهٔ خود بازی است و با لینک دانلود فارسی‌ساز تفاوت دارد.</p>
   <p><a href="https://dlfox.com/bleeding-nightmare/" target="_blank" rel="noopener noreferrer">صفحهٔ بازی Bleeding Nightmare در DLFOX ↗</a></p>
-  <hr>
-  <h2 lang="en" dir="ltr">Bleeding Nightmare Persian Translation — English information</h2>
-  <div lang="en" dir="ltr"><p>FARSI ORIGIN provides the dedicated <strong>Bleeding Nightmare Persian localization</strong> page. Find the Bleeding Nightmare Persian patch download, package information, and installation guidance here.</p><p>Search this title as <strong>Bleeding Nightmare Persian Translation</strong>, <strong>Bleeding Nightmare Persian Patch</strong>, <strong>Bleeding Nightmare Farsi localization</strong>, or <strong>Bleeding Nightmare Persian language patch</strong>. The download is the localization package, not the original game.</p></div>
-  <hr>
+<hr>
   <h2>پشتیبانی و به‌روزرسانی‌ها</h2>
   <p>برای خبرهای انتشار، راهنمایی و پشتیبانی به <a href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer">تلگرام FARSI ORIGIN</a> مراجعه کنید. سایر فارسی‌سازها در <a href="https://origin-core.github.io/Farsi-Origin/">آرشیو فارسی‌سازهای فارسی اوریجین</a> قرار دارند.</p>
 </article>

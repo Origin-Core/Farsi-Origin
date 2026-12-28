@@ -8,7 +8,7 @@ permalink: /
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>فارسی اوریجین (FARSI ORIGIN) | دانلود فارسی‌ساز بازی‌های کامپیوتری</title>
-  <meta name="description" content="FARSI ORIGIN (فارسی اوریجین)؛ آرشیو فارسی‌ساز بازی‌های ویدیویی، دانلود Persian Game Localization و Farsi Patch برای Windows و PC.">
+  <meta name="description" content="فارسی‌ساز بازی‌های کامپیوتری را در آرشیو FARSI ORIGIN پیدا کنید؛ دانلود فارسی‌ساز بازی، معرفی و راهنمای نصب، اطلاعات نسخه و صفحه اختصاصی هر بازی برای ویندوز و کامپیوتر.">
   <meta name="keywords" content="فارسی ساز فارسی اوریجین, فارسی‌ساز FARSI ORIGIN, دانلود فارسی ساز بازی, فارسی سازی بازی کامپیوتری, فارسی ساز بازی های PC, فارسی ساز ویندوز, Farsi Origin, FARSI ORIGIN, Farsi-Origin, Persian Game Localization, Persian Translation Patch, Farsi Game Patch, دانلود فارسی‌ساز بازی">
   <meta name="author" content="FARSI ORIGIN">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -49,7 +49,7 @@ permalink: /
         "@id":"https://origin-core.github.io/Farsi-Origin/#organization",
         "name":"FARSI ORIGIN",
         "url":"https://origin-core.github.io/Farsi-Origin/",
-        "sameAs":["https://t.me/Mix_Develop","https://youtube.com/@mixo_6"]
+        "sameAs":["https://t.me/farsi_origin","https://t.me/Mix_Develop","https://t.me/RTX_GAME_ir","https://youtube.com/@mixo_6"]
       },
       {
         "@type":"CollectionPage",
@@ -144,6 +144,7 @@ permalink: /
     /* Header */
     .header{position:fixed;z-index:80;top:0;right:0;left:0;border-bottom:1px solid rgba(166,190,224,.09);background:rgba(8,11,20,.62);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);transition:background .3s ease,box-shadow .3s ease}
     .header.scrolled{background:rgba(8,11,20,.91);box-shadow:0 12px 40px rgba(0,0,0,.2)}
+    .header::after{content:"";position:absolute;left:0;bottom:-1px;width:var(--scroll-progress,0%);height:2px;background:linear-gradient(90deg,var(--cyan),var(--violet));box-shadow:0 0 15px rgba(90,201,224,.36);transition:width .12s linear}
     .header-inner{height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}
     .brand{display:inline-flex;align-items:center;gap:12px;min-width:0}
     .brand-mark{width:42px;height:42px;object-fit:contain;filter:drop-shadow(0 0 13px rgba(90,201,224,.3));transition:transform .6s var(--ease)}
@@ -206,6 +207,17 @@ permalink: /
     .game-card{--rx:0deg;--ry:0deg;position:relative;display:flex;flex-direction:column;min-width:0;height:100%;overflow:hidden;border:1px solid rgba(162,190,223,.13);border-radius:22px;background:linear-gradient(145deg,rgba(22,31,51,.88),rgba(12,17,30,.94));box-shadow:0 18px 55px rgba(0,0,0,.17);opacity:0;transform:translateY(25px) scale(.985);transition:opacity .65s var(--ease),transform .55s var(--ease),border-color .4s ease,box-shadow .4s ease;transform-style:preserve-3d}
     .game-card.visible{opacity:1;transform:translateY(0) scale(1)}
     .game-card:hover{z-index:2;border-color:rgba(128,217,235,.4);box-shadow:0 28px 75px rgba(0,0,0,.34),0 0 35px rgba(90,201,224,.08);transform:translateY(-8px) rotateX(var(--rx)) rotateY(var(--ry))}
+    .game-card{isolation:isolate;backface-visibility:hidden}
+    .game-card::before{content:"";position:absolute;z-index:1;inset:0;border:1px solid rgba(166,232,243,.08);border-radius:inherit;pointer-events:none;opacity:.5;transition:opacity .45s ease,border-color .45s ease}
+    .game-card::after{content:"";position:absolute;z-index:3;top:-70%;left:-75%;width:42%;height:240%;transform:rotate(24deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.075),transparent);pointer-events:none;transition:left .85s var(--ease)}
+    .game-card:hover::before{opacity:1;border-color:rgba(166,232,243,.22)}
+    .game-card:hover::after{left:135%}
+    .card-cover,.card-body{position:relative;z-index:2}
+    .card-cover{background:radial-gradient(ellipse at 50% 45%,rgba(90,201,224,.11),transparent 68%),linear-gradient(135deg,#1a2941,#121a2a)}
+    .card-cover img{transition:transform .8s var(--ease),filter .7s ease}
+    .game-card:hover .card-cover img{transform:scale(1.025);filter:saturate(1.1) brightness(1.06)}
+    .card-body{min-height:225px}
+    .card-title{letter-spacing:-.015em}
     .card-cover{position:relative;aspect-ratio:16/10;overflow:hidden;background:linear-gradient(135deg,#1a2941,#121a2a)}
     .card-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(166,232,243,.045),transparent 55%);pointer-events:none}
     .card-cover img{width:100%;height:100%;padding:8px;object-fit:contain;object-position:center;transition:filter .7s ease}
@@ -229,20 +241,41 @@ permalink: /
     .empty-inner{max-width:530px}.empty-icon{display:grid;place-items:center;width:65px;height:65px;margin:0 auto 15px;border:1px solid rgba(166,232,243,.19);border-radius:20px;background:rgba(166,232,243,.06);color:var(--ice)}
     .empty-state h3{margin:0 0 8px;font-size:1.22rem}.empty-state p{margin:0;color:var(--muted);font-size:.84rem;line-height:2}
 
-    /* Tutorial */
-    .tutorial-section{padding-top:30px}
-    .tutorial-panel{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,.72fr);gap:35px;align-items:center;overflow:hidden;padding:clamp(25px,4vw,52px);border:1px solid rgba(168,139,255,.18);border-radius:30px;background:radial-gradient(ellipse at 90% 30%,rgba(133,105,190,.16),transparent 43%),linear-gradient(125deg,rgba(19,27,47,.94),rgba(12,16,30,.94));box-shadow:0 26px 85px rgba(0,0,0,.2)}
-    .tutorial-panel::after{content:"";position:absolute;left:-125px;bottom:-235px;width:420px;height:420px;border:1px solid rgba(168,139,255,.13);border-radius:50%;box-shadow:0 0 0 32px rgba(168,139,255,.025),0 0 0 75px rgba(168,139,255,.018);pointer-events:none}
-    .tutorial-title{margin:13px 0 10px;font-size:clamp(1.8rem,3vw,2.7rem)}
-    .tutorial-copy p{max-width:680px;margin:0 0 22px;color:#aab8ce;font-size:.88rem;line-height:2.15}
-    .tutorial-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 24px;padding:0;list-style:none}
-    .tutorial-steps li{display:flex;align-items:center;gap:10px;padding:11px 12px;border:1px solid rgba(160,184,221,.11);border-radius:12px;background:rgba(255,255,255,.025);color:#c5d2e3;font-size:.75rem}
-    .tutorial-steps b{display:grid;place-items:center;width:25px;height:25px;flex:none;border-radius:8px;background:rgba(168,139,255,.12);color:#c6b8ff;font:700 .66rem var(--brand)}
-    .tutorial-art{position:relative;z-index:1;display:grid;place-items:center;min-height:270px}
-    .tutorial-art::before{content:"";position:absolute;width:240px;height:240px;border:1px solid rgba(168,139,255,.22);border-radius:50%;box-shadow:0 0 70px rgba(168,139,255,.1),inset 0 0 50px rgba(168,139,255,.06)}
-    .tutorial-art img{position:relative;width:min(86%,310px);max-height:280px;object-fit:contain;filter:drop-shadow(0 20px 35px rgba(0,0,0,.42));transition:transform .7s var(--ease)}
-    .tutorial-panel:hover .tutorial-art img{transform:translateY(-7px) rotate(-2deg)}
-
+    /* Community hub */
+    .community-section{padding-top:24px;padding-bottom:clamp(82px,10vw,130px)}
+    .community-shell{position:relative;isolation:isolate;overflow:hidden;padding:clamp(26px,5vw,58px);border:1px solid rgba(168,139,255,.22);border-radius:34px;background:radial-gradient(ellipse at 86% 4%,rgba(168,139,255,.16),transparent 42%),radial-gradient(ellipse at 8% 100%,rgba(90,201,224,.12),transparent 42%),linear-gradient(135deg,rgba(18,27,46,.96),rgba(8,14,26,.97));box-shadow:0 34px 100px rgba(0,0,0,.27),inset 0 1px rgba(255,255,255,.045)}
+    .community-shell::before{content:"";position:absolute;z-index:-1;left:-125px;bottom:-260px;width:500px;height:500px;border:1px solid rgba(166,232,243,.12);border-radius:50%;box-shadow:0 0 0 34px rgba(166,232,243,.018),0 0 0 82px rgba(166,232,243,.012),0 0 80px rgba(90,201,224,.07);animation:slowSpin 62s linear infinite}
+    .community-heading{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:30px}
+    .community-heading-copy{max-width:760px}
+    .community-title{margin:13px 0 9px;font-size:clamp(2rem,4.2vw,3.55rem)}
+    .community-intro{max-width:700px;margin:0;color:#aab8ce;font-size:.9rem;line-height:2.15}
+    .community-stamp{display:flex;align-items:center;gap:12px;flex:none;padding:12px 15px;border:1px solid rgba(166,232,243,.2);border-radius:15px;background:rgba(166,232,243,.045);color:var(--ice);box-shadow:0 0 34px rgba(90,201,224,.06)}
+    .community-stamp span{font:700 1.75rem var(--brand);letter-spacing:-.08em}
+    .community-stamp small{font:700 .57rem/1.35 var(--brand);letter-spacing:.13em;color:#9daac0}
+    .community-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .community-card{position:relative;isolation:isolate;display:flex;flex-direction:column;min-width:0;min-height:236px;padding:23px;border:1px solid rgba(162,190,223,.15);border-radius:21px;overflow:hidden;background:linear-gradient(145deg,rgba(28,39,62,.72),rgba(9,15,28,.9));color:var(--white);box-shadow:0 18px 48px rgba(0,0,0,.19);transition:transform .48s var(--ease),border-color .4s ease,box-shadow .45s ease,background .4s ease}
+    .community-card::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 88% 0%,var(--community-glow,rgba(90,201,224,.18)),transparent 56%);opacity:.85;transition:opacity .4s ease}
+    .community-card::after{content:"";position:absolute;z-index:2;top:-65%;left:-80%;width:42%;height:230%;transform:rotate(23deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.075),transparent);pointer-events:none;transition:left .85s var(--ease)}
+    .community-card:hover{transform:translateY(-8px) scale(1.012);border-color:rgba(166,232,243,.34);box-shadow:0 28px 65px rgba(0,0,0,.34),0 0 34px rgba(90,201,224,.08)}
+    .community-card:hover::after{left:135%}
+    .community-card:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+    .community-origin{--community-glow:rgba(90,201,224,.23)}
+    .community-mix{--community-glow:rgba(168,139,255,.23)}
+    .community-rtx{--community-glow:rgba(228,197,142,.2)}
+    .community-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .community-mark{display:grid;place-items:center;width:47px;height:47px;border:1px solid rgba(166,232,243,.22);border-radius:14px;background:rgba(166,232,243,.07);color:var(--ice);font:800 .85rem var(--brand);box-shadow:0 8px 25px rgba(0,0,0,.16);transition:transform .45s var(--ease),box-shadow .45s ease}
+    .community-mix .community-mark{border-color:rgba(180,161,255,.3);background:rgba(168,139,255,.1);color:#d5caff}
+    .community-rtx .community-mark{border-color:rgba(228,197,142,.28);background:rgba(228,197,142,.08);color:#f0d7a9}
+    .community-card:hover .community-mark{transform:rotate(-7deg) scale(1.08);box-shadow:0 0 30px rgba(90,201,224,.12)}
+    .community-state{padding:5px 9px;border:1px solid rgba(162,190,223,.14);border-radius:999px;color:#a9bad0;font-size:.65rem}
+    .community-card h3{margin:18px 0 6px;color:#f1f5ff;font:700 1rem var(--brand);letter-spacing:.035em;direction:ltr;text-align:right}
+    .community-card p{max-width:330px;margin:0 0 19px;color:#a0aec2;font-size:.79rem;line-height:2}
+    .community-action{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:13px;border-top:1px solid rgba(160,188,220,.11);color:var(--ice);font-size:.77rem;font-weight:800}
+    .community-action b{display:grid;place-items:center;width:29px;height:29px;border:1px solid rgba(166,232,243,.2);border-radius:9px;background:rgba(166,232,243,.06);font:700 .9rem var(--brand);transition:transform .35s var(--ease)}
+    .community-card:hover .community-action b{transform:translate(-3px,-3px)}
+    .community-footnote{display:flex;align-items:center;gap:9px;margin:22px 0 0;color:#7e91aa;font-size:.75rem}
+    .community-footnote span{color:var(--gold);text-shadow:0 0 15px rgba(228,197,142,.5)}
+    
     /* Footer */
     .footer{padding:34px 0 45px;border-top:1px solid rgba(157,186,219,.1);background:rgba(5,8,15,.55)}
     .footer-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
@@ -313,8 +346,8 @@ permalink: /
     @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
     @keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-13px) rotate(1deg)}}
     @media(max-width:1100px){.catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-grid{grid-template-columns:1fr .8fr}.hero-stage{min-height:410px}}
-    @media(max-width:820px){.container{width:min(100% - 38px,1440px)}.header-inner{height:72px}.nav{gap:15px}.nav a:nth-child(3){display:none}.hero{padding-top:120px}.hero-grid{grid-template-columns:1fr}.hero-copy{max-width:720px}.hero-stage{position:absolute;left:-90px;top:115px;width:53%;min-height:360px;opacity:.23;pointer-events:none}.hero-stage .stage-chip{display:none}.hero-copy{z-index:3}.hero-title{max-width:700px}.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tutorial-panel{grid-template-columns:1fr .55fr}.tutorial-art{min-height:230px}}
-    @media(max-width:560px){.container{width:calc(100% - 28px)}.brand-mark{width:35px;height:35px}.brand-name{font-size:.98rem}.header-inner{gap:10px}.nav{gap:12px;font-size:.72rem}.nav a:nth-child(2){display:none}.header-cta{min-height:38px;padding:7px 10px;font-size:.7rem}.hero{min-height:92svh;padding:112px 0 55px}.hero-stage{left:-120px;top:95px;width:80%;opacity:.17}.hero-title{font-size:clamp(3rem,15vw,4.7rem)}.hero-sub{font-size:.94rem}.hero-actions{flex-direction:column;align-items:stretch}.hero-actions .btn{width:100%}.hero-stats{gap:20px}.section{padding:72px 0}.section-head{align-items:flex-start;flex-direction:column;gap:12px}.section-aside{white-space:normal}.catalog-toolbar{align-items:stretch;flex-direction:column;padding:11px}.search-wrap{max-width:none}.filters{justify-content:space-between}.filter{flex:1;padding:8px 10px}.catalog-grid{grid-template-columns:1fr;gap:15px}.card-cover{aspect-ratio:16/9}.card-body{padding:16px}.card-desc{min-height:76px;-webkit-line-clamp:3}.tutorial-panel{grid-template-columns:1fr;padding:24px 19px}.tutorial-art{grid-row:1;min-height:190px}.tutorial-art img{max-height:210px}.tutorial-art::before{width:180px;height:180px}.tutorial-steps{grid-template-columns:1fr}.footer-inner{align-items:flex-start;flex-direction:column}.dialog{padding:27px 20px}.dialog-actions{flex-direction:column}.dialog-actions .btn{width:100%}}
+    @media(max-width:820px){.container{width:min(100% - 38px,1440px)}.header-inner{height:72px}.nav{gap:15px}.nav a:nth-child(3){display:none}.hero{padding-top:120px}.hero-grid{grid-template-columns:1fr}.hero-copy{max-width:720px}.hero-stage{position:absolute;left:-90px;top:115px;width:53%;min-height:360px;opacity:.23;pointer-events:none}.hero-stage .stage-chip{display:none}.hero-copy{z-index:3}.hero-title{max-width:700px}.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.community-heading{align-items:flex-start}.community-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.community-card:last-child{grid-column:1/-1}}
+    @media(max-width:560px){.container{width:calc(100% - 28px)}.brand-mark{width:35px;height:35px}.brand-name{font-size:.98rem}.header-inner{gap:10px}.nav{gap:12px;font-size:.72rem}.nav a:nth-child(2){display:none}.header-cta{min-height:38px;padding:7px 10px;font-size:.7rem}.hero{min-height:92svh;padding:112px 0 55px}.hero-stage{left:-120px;top:95px;width:80%;opacity:.17}.hero-title{font-size:clamp(3rem,15vw,4.7rem)}.hero-sub{font-size:.94rem}.hero-actions{flex-direction:column;align-items:stretch}.hero-actions .btn{width:100%}.hero-stats{gap:20px}.section{padding:72px 0}.section-head{align-items:flex-start;flex-direction:column;gap:12px}.section-aside{white-space:normal}.catalog-toolbar{align-items:stretch;flex-direction:column;padding:11px}.search-wrap{max-width:none}.filters{justify-content:space-between}.filter{flex:1;padding:8px 10px}.catalog-grid{grid-template-columns:1fr;gap:15px}.card-cover{aspect-ratio:16/9}.card-body{padding:16px}.card-desc{min-height:76px;-webkit-line-clamp:3}.community-shell{padding:24px 18px}.community-heading{gap:18px}.community-stamp{display:none}.community-grid{grid-template-columns:1fr}.community-card:last-child{grid-column:auto}.community-card{min-height:205px;padding:20px}.footer-inner{align-items:flex-start;flex-direction:column}.dialog{padding:27px 20px}.dialog-actions{flex-direction:column}.dialog-actions .btn{width:100%}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal,.game-card{opacity:1!important;transform:none!important}}
   </style>
 </head>
@@ -336,7 +369,7 @@ permalink: /
       <nav class="nav" aria-label="منوی اصلی">
         <a href="#home">خانه</a>
         <a href="#library">مخزن فارسی‌سازها</a>
-        <a href="#tutorial">آموزش نصب</a>
+        <a href="#community">کانال‌های تلگرام</a>
         <a href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer">تلگرام</a>
       </nav>
       <a class="btn btn-primary header-cta" href="https://rtx-game.rtx-game.workers.dev/" target="_blank" rel="noopener noreferrer">سایت اصلی <span aria-hidden="true">↗</span></a>
@@ -439,31 +472,42 @@ permalink: /
       </div>
     </section>
 
-    <section class="section tutorial-section" id="tutorial">
+    <section class="section community-section" id="community" aria-labelledby="community-title">
       <div class="container">
-        <div class="tutorial-panel reveal">
-          <div class="tutorial-copy">
-            <span class="eyebrow">INSTALLATION GUIDE</span>
-            <h2 class="display tutorial-title gradient-text">راهنمای نصب فارسی‌ساز</h2>
-            <p>برای نصب فارسی‌ساز، ابتدا فایل فشرده را استخراج کن، راهنمای داخل پوشه را بخون و مراحل مخصوص همان بازی رو انجام بده. قبل از نصب، از فایل‌های اصلی بازی نسخه پشتیبان داشته باش.</p>
-            <ol class="tutorial-steps">
-              <li><b>01</b> استخراج فایل فشرده</li>
-              <li><b>02</b> مطالعه راهنمای داخل پوشه</li>
-              <li><b>03</b> انتخاب مسیر نصب بازی</li>
-              <li><b>04</b> اجرای بازی و بررسی نتیجه</li>
-            </ol>
-            <div class="hero-actions">
-              <a class="btn btn-primary" id="tutorial-download" href="https://github.com/Origin-Core/Farsi-Origin/raw/refs/heads/main/AMOZISH.zip" target="_blank" rel="noopener noreferrer">دریافت راهنمای نصب <span aria-hidden="true">↓</span></a>
-              <a class="btn btn-quiet" href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer">پشتیبانی تلگرام <span aria-hidden="true">↗</span></a>
+        <div class="community-shell reveal">
+          <div class="community-heading">
+            <div class="community-heading-copy">
+              <span class="eyebrow">JOIN THE ORIGIN NETWORK</span>
+              <h2 class="display community-title gradient-text" id="community-title">فارسی‌ساز بازیت رو پیدا نکردی؟</h2>
+              <p class="community-intro">اسم بازی رو برامون بفرست؛ درخواستت رو بررسی می‌کنیم. برای انتشارهای تازه، پشتیبانی و خبرهای دنیای فارسی‌سازی از کانال‌های رسمی ما همراه شو.</p>
             </div>
+            <div class="community-stamp" aria-hidden="true"><span>FA</span><small>GAME<br>LOCALIZATION</small></div>
           </div>
-          <div class="tutorial-art">
-            <img src="https://raw.githubusercontent.com/Origin-Core/Farsi-Origin/main/AMOZISH.png" alt="راهنمای نصب فارسی‌ساز FARSI ORIGIN" loading="lazy">
+          <div class="community-grid">
+            <a class="community-card community-origin" href="https://t.me/farsi_origin" target="_blank" rel="noopener noreferrer" aria-label="ورود به کانال FARSI ORIGIN در تلگرام">
+              <span class="community-card-top"><span class="community-mark">FO</span><span class="community-state">کانال فارسی‌سازی</span></span>
+              <h3>FARSI ORIGIN</h3>
+              <p>آرشیو فارسی‌سازها، معرفی محصولات تازه و خبر انتشار ترجمه‌های جدید.</p>
+              <span class="community-action">ورود به کانال <b aria-hidden="true">↗</b></span>
+            </a>
+            <a class="community-card community-mix" href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer" aria-label="ورود به کانال MIX DEVELOP در تلگرام">
+              <span class="community-card-top"><span class="community-mark">MX</span><span class="community-state">خبر و پشتیبانی</span></span>
+              <h3>MIX DEVELOP</h3>
+              <p>اطلاعیه‌ها، ارتباط با تیم و دنبال‌کردن پروژه‌ها و به‌روزرسانی‌ها.</p>
+              <span class="community-action">ورود به کانال <b aria-hidden="true">↗</b></span>
+            </a>
+            <a class="community-card community-rtx" href="https://t.me/RTX_GAME_ir" target="_blank" rel="noopener noreferrer" aria-label="ورود به کانال RTX GAME در تلگرام">
+              <span class="community-card-top"><span class="community-mark">RTX</span><span class="community-state">بازی و ابزار</span></span>
+              <h3>RTX GAME</h3>
+              <p>خبرهای مرتبط با بازی‌ها، ابزارها و محصولات دیجیتال RTX GAME.</p>
+              <span class="community-action">ورود به کانال <b aria-hidden="true">↗</b></span>
+            </a>
           </div>
+          <p class="community-footnote"><span aria-hidden="true">✦</span> بازی بعدی که دوست داری فارسی بشه، شاید با پیام تو به آرشیو اضافه بشه.</p>
         </div>
       </div>
     </section>
-  </main>
+</main>
 
   <footer class="footer">
     <div class="container footer-inner">
@@ -473,7 +517,7 @@ permalink: /
       </div>
       <div class="footer-links">
         <a class="footer-link" href="https://rtx-game.rtx-game.workers.dev/" target="_blank" rel="noopener noreferrer">سایت اصلی ↗</a>
-        <a class="footer-link" href="https://t.me/Mix_Develop" target="_blank" rel="noopener noreferrer">تلگرام</a>
+        <a class="footer-link" href="#community">کانال‌های تلگرام</a>
         <a class="footer-link" href="https://youtube.com/@mixo_6" target="_blank" rel="noopener noreferrer">YouTube</a>
         <a class="footer-link" href="https://github.com/Origin-Core/Farsi-Origin" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
@@ -817,7 +861,17 @@ permalink: /
     });
     document.addEventListener("keydown",function(event){if(event.key==="Escape"){closeOverlay("welcome-modal");closeOverlay("detail-modal");}});
     const header=document.getElementById("header");
-    window.addEventListener("scroll",function(){header.classList.toggle("scrolled",window.scrollY>35);},{passive:true});
+    let scrollFrame=0;
+    window.addEventListener("scroll",function(){
+      if(scrollFrame)return;
+      scrollFrame=window.requestAnimationFrame(function(){
+        const maxScroll=document.documentElement.scrollHeight-window.innerHeight;
+        const progress=maxScroll>0?Math.min(100,Math.max(0,(window.scrollY/maxScroll)*100)):0;
+        header.classList.toggle("scrolled",window.scrollY>35);
+        header.style.setProperty("--scroll-progress",progress.toFixed(2)+"%");
+        scrollFrame=0;
+      });
+    },{passive:true});
     const revealObserver=new IntersectionObserver(function(entries){
       entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add("in");revealObserver.unobserve(entry.target);}});
     },{threshold:.08});
